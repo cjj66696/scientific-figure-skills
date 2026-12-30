@@ -1,0 +1,6 @@
+id,label,kind,x,G,dock
+R,Reactants,min,0,0,split
+I,Complex,min,0.25,-3.2,split
+A,TS-A,ts,0.52,11.0,below
+B,TS-B,ts,0.52,17.9,above
+P,Products,min,1,-9.5,split

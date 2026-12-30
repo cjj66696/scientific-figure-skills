@@ -1,0 +1,166 @@
+{
+  "style": "style.json",
+  "energy": {
+    "csv": "../assets/demo.csv",
+    "title": "Relative free energy",
+    "reference": "R",
+    "unit": "kcal/mol",
+    "limits": [
+      -10,
+      20
+    ],
+    "ticks": [
+      -10,
+      0,
+      10,
+      20
+    ],
+    "level_pt": 35,
+    "paths": [
+      {
+        "name": "Route A",
+        "states": [
+          "R",
+          "I",
+          "A",
+          "P"
+        ]
+      },
+      {
+        "name": "Route B",
+        "states": [
+          "R",
+          "I",
+          "B",
+          "P"
+        ]
+      }
+    ],
+    "barriers": [
+      [
+        "I",
+        "A"
+      ],
+      [
+        "I",
+        "B"
+      ]
+    ],
+    "difference": [
+      "A",
+      "B"
+    ],
+    "credit": "Synthetic example  ·  invented energies for a layout exercise"
+  },
+  "geometry": {
+    "title": "Transition-state geometries",
+    "unit": "angstrom",
+    "angles": [
+      -12,
+      30,
+      -9
+    ],
+    "scale_pt_A": 23,
+    "bonds": [
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        11,
+        6
+      ],
+      [
+        7,
+        12
+      ],
+      [
+        8,
+        13
+      ],
+      [
+        9,
+        14
+      ],
+      [
+        10,
+        15
+      ],
+      [
+        11,
+        16
+      ]
+    ],
+    "contacts": [
+      {
+        "pair": [
+          1,
+          2
+        ],
+        "kind": "forming",
+        "offset": [
+          -10,
+          15
+        ]
+      },
+      {
+        "pair": [
+          2,
+          3
+        ],
+        "kind": "breaking",
+        "offset": [
+          4,
+          17
+        ]
+      }
+    ],
+    "models": [
+      {
+        "id": "A",
+        "file": "../assets/ts-a.xyz"
+      },
+      {
+        "id": "B",
+        "file": "../assets/ts-b.xyz"
+      }
+    ],
+    "credit": "Synthetic example  ·  illustrative coordinates  ·  distances in Å"
+  },
+  "mechanism": "cycle.json",
+  "outputs": {
+    "01-profile": "energy",
+    "02-transition": "geometry",
+    "03-mechanism": "mechanism",
+    "04-evidence": "combined"
+  },
+  "illustrative": true
+}

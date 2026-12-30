@@ -1,0 +1,63 @@
+{
+  "style": "style.json",
+  "illustrative": true,
+  "palette": "indigo_amber",
+  "energy": {
+    "csv": "../assets/relay.csv",
+    "title": "Four stages with local barriers",
+    "reference": null,
+    "reference_note": "Reference state omitted from view",
+    "unit": "kcal/mol",
+    "limits": [
+      -20,
+      34
+    ],
+    "ticks": [
+      -20,
+      -10,
+      0,
+      10,
+      20,
+      30
+    ],
+    "level_pt": 24,
+    "paths": [
+      {
+        "name": "Sequence",
+        "states": [
+          "S",
+          "T1",
+          "I1",
+          "T2",
+          "I2",
+          "T3",
+          "I3",
+          "T4",
+          "Z"
+        ]
+      }
+    ],
+    "barriers": [
+      [
+        "S",
+        "T1"
+      ],
+      [
+        "I1",
+        "T2"
+      ],
+      [
+        "I2",
+        "T3"
+      ],
+      [
+        "I3",
+        "T4"
+      ]
+    ],
+    "credit": "Synthetic example  ·  arbitrary energies"
+  },
+  "outputs": {
+    "06-relay": "energy"
+  }
+}

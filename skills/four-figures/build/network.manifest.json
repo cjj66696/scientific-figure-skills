@@ -1,0 +1,136 @@
+{
+  "inputs": {
+    "config": "ba30b4e6cc63e2c6e40593077dd51375c85126939d46220682f0dc55d087ac20",
+    "assets": {},
+    "engine": "3d0e5f52d047d53825b161d7a05bb368afabe326522e1743198b1c607e478e18",
+    "module": "5bd5f2ea5c6bc70217bb2b9c84c0afb3abd1df7e40fcd21af5f17baf97130f48"
+  },
+  "files": {
+    "network.svg": "11199da337636ee47744d7b9b5a632be0d27132bb7a3b9debe0e3ed056af2474",
+    "network.pdf": "0c72733b4e9fbde30228f0029edc9f88964f647f0a7b3f80d0743d1ada516ec0",
+    "network.png": "cd58d5bfdcb081cdda9a984492a6b4c17056c1ff254066c9caf7338b54e797fb"
+  },
+  "method": "network",
+  "text_pt": [
+    [
+      "+0.00",
+      71.771,
+      142.116,
+      93.271,
+      149.116
+    ],
+    [
+      "+0.83",
+      221.588,
+      142.116,
+      243.088,
+      149.116
+    ],
+    [
+      "+1.25",
+      377.067,
+      142.116,
+      398.567,
+      149.116
+    ],
+    [
+      "Missing",
+      219.338,
+      76.371,
+      245.338,
+      83.553
+    ],
+    [
+      "-0.51",
+      378.817,
+      76.462,
+      396.817,
+      83.462
+    ],
+    [
+      "Input pool",
+      62.521,
+      150.213,
+      102.521,
+      158.213
+    ],
+    [
+      "Intermediate",
+      206.408,
+      150.213,
+      258.267,
+      158.213
+    ],
+    [
+      "Output pool",
+      364.317,
+      150.213,
+      411.317,
+      158.213
+    ],
+    [
+      "Side pool",
+      214.088,
+      84.559,
+      250.588,
+      92.559
+    ],
+    [
+      "Side product",
+      362.653,
+      84.559,
+      412.981,
+      92.559
+    ],
+    [
+      "Abundance mapped onto a proposed pathway",
+      11.339,
+      237.646,
+      271.034,
+      247.646
+    ],
+    [
+      "ILLUSTRATIVE ONLY",
+      390.305,
+      239.396,
+      462.047,
+      245.896
+    ],
+    [
+      "Node value = log₂ abundance ratio",
+      325.217,
+      206.661,
+      449.717,
+      213.843
+    ],
+    [
+      "Node colors show abundance direction. All arrows have equal width. The diagram lacks flux measurements.",
+      22.723,
+      6.965,
+      403.129,
+      14.146
+    ],
+    [
+      "Proposed step",
+      40.836,
+      208.246,
+      90.555,
+      215.428
+    ],
+    [
+      "Proposed branch",
+      114.355,
+      208.246,
+      174.073,
+      215.428
+    ]
+  ],
+  "software": {
+    "python": "3.14.5",
+    "matplotlib": "3.11.2",
+    "numpy": "2.5.5",
+    "pillow": "13.0.0",
+    "pymupdf": "2.3"
+  },
+  "dpi": 450
+}

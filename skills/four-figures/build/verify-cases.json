@@ -1,0 +1,200 @@
+{
+  "passed": 66,
+  "failed": 0,
+  "results": {
+    "motion": {
+      "input": "indices.1",
+      "rejected_bad_input": true,
+      "svg_group": "links",
+      "rejected_svg_mutation": true
+    },
+    "curve": {
+      "input": "x.1",
+      "rejected_bad_input": true,
+      "svg_group": "observed-0",
+      "rejected_svg_mutation": true
+    },
+    "front": {
+      "input": "directions.0",
+      "rejected_bad_input": true,
+      "svg_group": "efficient",
+      "rejected_svg_mutation": true
+    },
+    "parity": {
+      "input": "limits.3",
+      "rejected_bad_input": true,
+      "svg_group": "observed-0",
+      "rejected_svg_mutation": true
+    },
+    "hist": {
+      "input": "series.0.values.0",
+      "rejected_bad_input": true,
+      "svg_group": "bin-0-0",
+      "rejected_svg_mutation": true
+    },
+    "bars": {
+      "input": "values.0",
+      "rejected_bad_input": true,
+      "svg_group": "bar-0",
+      "rejected_svg_mutation": true
+    },
+    "interval": {
+      "input": "lower.0",
+      "rejected_bad_input": true,
+      "svg_group": "ci-0",
+      "rejected_svg_mutation": true
+    },
+    "heat": {
+      "input": "imputed.0",
+      "rejected_bad_input": true,
+      "svg_group": "value-3-5",
+      "rejected_svg_mutation": true
+    },
+    "table": {
+      "input": "rows.1.0",
+      "rejected_bad_input": true,
+      "svg_group": "cell-8-2",
+      "rejected_svg_mutation": true
+    },
+    "flow": {
+      "input": "notes",
+      "rejected_bad_input": true,
+      "svg_group": "node-0",
+      "rejected_svg_mutation": true
+    },
+    "schema": {
+      "input": "middle",
+      "rejected_bad_input": true,
+      "svg_group": "state-0",
+      "rejected_svg_mutation": true
+    },
+    "schedule": {
+      "input": "tasks.1.1",
+      "rejected_bad_input": true,
+      "svg_group": "known-0",
+      "rejected_svg_mutation": true
+    },
+    "acquisition": {
+      "input": "sd.0",
+      "rejected_bad_input": true,
+      "svg_group": "winner",
+      "rejected_svg_mutation": true
+    },
+    "space": {
+      "input": "items.0.1",
+      "rejected_bad_input": true,
+      "svg_group": "picked",
+      "rejected_svg_mutation": true
+    },
+    "embedding": {
+      "input": "panels.0.explained.0",
+      "rejected_bad_input": true,
+      "svg_group": "point-0-0",
+      "rejected_svg_mutation": true
+    },
+    "volcano": {
+      "input": "rows.0.q",
+      "rejected_bad_input": true,
+      "svg_group": "volcano-0",
+      "rejected_svg_mutation": true
+    },
+    "enrichment": {
+      "input": "rows.0.denominator",
+      "rejected_bad_input": true,
+      "svg_group": "term-0",
+      "rejected_svg_mutation": true
+    },
+    "spectrum": {
+      "input": "panels.0.traces.0.y",
+      "rejected_bad_input": true,
+      "svg_group": "trace-0-0",
+      "rejected_svg_mutation": true
+    },
+    "network": {
+      "input": "nodes.3.effect",
+      "rejected_bad_input": true,
+      "svg_group": "node-effect-3",
+      "rejected_svg_mutation": true
+    },
+    "landscape": {
+      "input": "values.0",
+      "rejected_bad_input": true,
+      "svg_group": "cell-0-0",
+      "rejected_svg_mutation": true
+    },
+    "scatter": {
+      "input": "points.0.group",
+      "rejected_bad_input": true,
+      "svg_group": "point-0-0",
+      "rejected_svg_mutation": true
+    },
+    "distribution": {
+      "input": "groups.0.units.0.values",
+      "rejected_bad_input": true,
+      "svg_group": "obs-0-0",
+      "rejected_svg_mutation": true
+    },
+    "micro": {
+      "input": "pixel_size_um.0",
+      "rejected_bad_input": true,
+      "svg_group": "scale-micro-0-3",
+      "rejected_svg_mutation": true
+    },
+    "volume": {
+      "input": "z_index",
+      "rejected_bad_input": true,
+      "svg_group": "scale-vol-0",
+      "rejected_svg_mutation": true
+    },
+    "skeleton": {
+      "input": "edges.0.0",
+      "rejected_bad_input": true,
+      "svg_group": "edge-1-0",
+      "rejected_svg_mutation": true
+    },
+    "trace": {
+      "input": "groups.0.records.0.values",
+      "rejected_bad_input": true,
+      "svg_group": "trace-0-0",
+      "rejected_svg_mutation": true
+    },
+    "structure": {
+      "input": "cards.0.graph.bonds.0.1",
+      "rejected_bad_input": true,
+      "svg_group": "A-bond-0",
+      "rejected_svg_mutation": true
+    },
+    "grid": {
+      "input": "cards.0.graph.atoms.0.xy",
+      "rejected_bad_input": true,
+      "svg_group": "cand0-bond-0",
+      "rejected_svg_mutation": true
+    },
+    "snapshots": {
+      "input": "cards.0.graph.atoms.0.part",
+      "rejected_bad_input": true,
+      "svg_group": "pose1-bond-0",
+      "rejected_svg_mutation": true
+    },
+    "levels": {
+      "input": "reference",
+      "rejected_bad_input": true,
+      "svg_group": "A-O1",
+      "rejected_svg_mutation": true
+    },
+    "paired": {
+      "input": "pairs.0.after",
+      "rejected_bad_input": true,
+      "svg_group": "a-delta",
+      "rejected_svg_mutation": true
+    },
+    "stack": {
+      "input": "tilt",
+      "rejected_bad_input": true,
+      "svg_group": "one-layer-0",
+      "rejected_svg_mutation": true
+    },
+    "overlap": true,
+    "cropped": true
+  }
+}

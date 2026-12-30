@@ -1,0 +1,1209 @@
+{
+  "method": "grid",
+  "module": "fragment",
+  "title": "Candidate structures by attachment rule",
+  "width_mm": 170,
+  "height_mm": 97,
+  "data": {
+    "cards": [
+      {
+        "id": "cand0",
+        "label": "Candidate 01",
+        "note": "Rule A · direct",
+        "graph": {
+          "atoms": [
+            {
+              "id": "a",
+              "element": "C",
+              "xy": [
+                0.12,
+                0.55
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "b",
+              "element": "C",
+              "xy": [
+                0.22,
+                0.77
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "c",
+              "element": "C",
+              "xy": [
+                0.35,
+                0.75
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "d",
+              "element": "C",
+              "xy": [
+                0.41,
+                0.53
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "e",
+              "element": "C",
+              "xy": [
+                0.31,
+                0.3
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "f",
+              "element": "C",
+              "xy": [
+                0.18,
+                0.32
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "g",
+              "element": "C",
+              "xy": [
+                0.7,
+                0.72
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "h",
+              "element": "C",
+              "xy": [
+                0.83,
+                0.7
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "i",
+              "element": "C",
+              "xy": [
+                0.89,
+                0.49
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "j",
+              "element": "C",
+              "xy": [
+                0.81,
+                0.28
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "k",
+              "element": "C",
+              "xy": [
+                0.68,
+                0.31
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "l",
+              "element": "C",
+              "xy": [
+                0.62,
+                0.52
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "m",
+              "element": "C",
+              "xy": [
+                0.53,
+                0.56
+              ],
+              "part": "variable"
+            }
+          ],
+          "bonds": [
+            [
+              "a",
+              "b",
+              "double"
+            ],
+            [
+              "b",
+              "c",
+              "single"
+            ],
+            [
+              "c",
+              "d",
+              "double"
+            ],
+            [
+              "d",
+              "e",
+              "single"
+            ],
+            [
+              "e",
+              "f",
+              "double"
+            ],
+            [
+              "f",
+              "a",
+              "single"
+            ],
+            [
+              "g",
+              "h",
+              "double"
+            ],
+            [
+              "h",
+              "i",
+              "single"
+            ],
+            [
+              "i",
+              "j",
+              "double"
+            ],
+            [
+              "j",
+              "k",
+              "single"
+            ],
+            [
+              "k",
+              "l",
+              "double"
+            ],
+            [
+              "l",
+              "g",
+              "single"
+            ],
+            [
+              "d",
+              "m",
+              "single"
+            ],
+            [
+              "l",
+              "m",
+              "single"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "cand1",
+        "label": "Candidate 02",
+        "note": "Rule A · offset",
+        "graph": {
+          "atoms": [
+            {
+              "id": "a",
+              "element": "C",
+              "xy": [
+                0.12,
+                0.55
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "b",
+              "element": "C",
+              "xy": [
+                0.22,
+                0.77
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "c",
+              "element": "C",
+              "xy": [
+                0.35,
+                0.75
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "d",
+              "element": "C",
+              "xy": [
+                0.41,
+                0.53
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "e",
+              "element": "C",
+              "xy": [
+                0.31,
+                0.3
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "f",
+              "element": "C",
+              "xy": [
+                0.18,
+                0.32
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "g",
+              "element": "C",
+              "xy": [
+                0.7,
+                0.69
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "h",
+              "element": "C",
+              "xy": [
+                0.83,
+                0.6699999999999999
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "i",
+              "element": "C",
+              "xy": [
+                0.89,
+                0.45999999999999996
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "j",
+              "element": "C",
+              "xy": [
+                0.81,
+                0.25
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "k",
+              "element": "C",
+              "xy": [
+                0.68,
+                0.28
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "l",
+              "element": "C",
+              "xy": [
+                0.62,
+                0.49
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "m",
+              "element": "C",
+              "xy": [
+                0.53,
+                0.48
+              ],
+              "part": "variable"
+            }
+          ],
+          "bonds": [
+            [
+              "a",
+              "b",
+              "double"
+            ],
+            [
+              "b",
+              "c",
+              "single"
+            ],
+            [
+              "c",
+              "d",
+              "double"
+            ],
+            [
+              "d",
+              "e",
+              "single"
+            ],
+            [
+              "e",
+              "f",
+              "double"
+            ],
+            [
+              "f",
+              "a",
+              "single"
+            ],
+            [
+              "g",
+              "h",
+              "double"
+            ],
+            [
+              "h",
+              "i",
+              "single"
+            ],
+            [
+              "i",
+              "j",
+              "double"
+            ],
+            [
+              "j",
+              "k",
+              "single"
+            ],
+            [
+              "k",
+              "l",
+              "double"
+            ],
+            [
+              "l",
+              "g",
+              "single"
+            ],
+            [
+              "d",
+              "m",
+              "single"
+            ],
+            [
+              "k",
+              "m",
+              "single"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "cand2",
+        "label": "Candidate 03",
+        "note": "Rule B · rotated",
+        "graph": {
+          "atoms": [
+            {
+              "id": "a",
+              "element": "C",
+              "xy": [
+                0.12,
+                0.55
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "b",
+              "element": "C",
+              "xy": [
+                0.22,
+                0.77
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "c",
+              "element": "C",
+              "xy": [
+                0.35,
+                0.75
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "d",
+              "element": "C",
+              "xy": [
+                0.41,
+                0.53
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "e",
+              "element": "C",
+              "xy": [
+                0.31,
+                0.3
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "f",
+              "element": "C",
+              "xy": [
+                0.18,
+                0.32
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "g",
+              "element": "C",
+              "xy": [
+                0.7,
+                0.77
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "h",
+              "element": "C",
+              "xy": [
+                0.83,
+                0.75
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "i",
+              "element": "C",
+              "xy": [
+                0.89,
+                0.54
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "j",
+              "element": "C",
+              "xy": [
+                0.81,
+                0.33
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "k",
+              "element": "C",
+              "xy": [
+                0.68,
+                0.36
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "l",
+              "element": "C",
+              "xy": [
+                0.62,
+                0.5700000000000001
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "m",
+              "element": "C",
+              "xy": [
+                0.53,
+                0.59
+              ],
+              "part": "variable"
+            }
+          ],
+          "bonds": [
+            [
+              "a",
+              "b",
+              "double"
+            ],
+            [
+              "b",
+              "c",
+              "single"
+            ],
+            [
+              "c",
+              "d",
+              "double"
+            ],
+            [
+              "d",
+              "e",
+              "single"
+            ],
+            [
+              "e",
+              "f",
+              "double"
+            ],
+            [
+              "f",
+              "a",
+              "single"
+            ],
+            [
+              "g",
+              "h",
+              "double"
+            ],
+            [
+              "h",
+              "i",
+              "single"
+            ],
+            [
+              "i",
+              "j",
+              "double"
+            ],
+            [
+              "j",
+              "k",
+              "single"
+            ],
+            [
+              "k",
+              "l",
+              "double"
+            ],
+            [
+              "l",
+              "g",
+              "single"
+            ],
+            [
+              "d",
+              "m",
+              "single"
+            ],
+            [
+              "l",
+              "m",
+              "single"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "cand3",
+        "label": "Candidate 04",
+        "note": "Rule B · offset",
+        "graph": {
+          "atoms": [
+            {
+              "id": "a",
+              "element": "C",
+              "xy": [
+                0.12,
+                0.55
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "b",
+              "element": "C",
+              "xy": [
+                0.22,
+                0.77
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "c",
+              "element": "C",
+              "xy": [
+                0.35,
+                0.75
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "d",
+              "element": "C",
+              "xy": [
+                0.41,
+                0.53
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "e",
+              "element": "C",
+              "xy": [
+                0.31,
+                0.3
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "f",
+              "element": "C",
+              "xy": [
+                0.18,
+                0.32
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "g",
+              "element": "C",
+              "xy": [
+                0.7,
+                0.84
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "h",
+              "element": "C",
+              "xy": [
+                0.83,
+                0.82
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "i",
+              "element": "C",
+              "xy": [
+                0.89,
+                0.61
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "j",
+              "element": "C",
+              "xy": [
+                0.81,
+                0.4
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "k",
+              "element": "C",
+              "xy": [
+                0.68,
+                0.43
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "l",
+              "element": "C",
+              "xy": [
+                0.62,
+                0.64
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "m",
+              "element": "C",
+              "xy": [
+                0.53,
+                0.36
+              ],
+              "part": "variable"
+            }
+          ],
+          "bonds": [
+            [
+              "a",
+              "b",
+              "double"
+            ],
+            [
+              "b",
+              "c",
+              "single"
+            ],
+            [
+              "c",
+              "d",
+              "double"
+            ],
+            [
+              "d",
+              "e",
+              "single"
+            ],
+            [
+              "e",
+              "f",
+              "double"
+            ],
+            [
+              "f",
+              "a",
+              "single"
+            ],
+            [
+              "g",
+              "h",
+              "double"
+            ],
+            [
+              "h",
+              "i",
+              "single"
+            ],
+            [
+              "i",
+              "j",
+              "double"
+            ],
+            [
+              "j",
+              "k",
+              "single"
+            ],
+            [
+              "k",
+              "l",
+              "double"
+            ],
+            [
+              "l",
+              "g",
+              "single"
+            ],
+            [
+              "d",
+              "m",
+              "single"
+            ],
+            [
+              "k",
+              "m",
+              "single"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "cand4",
+        "label": "Candidate 05",
+        "note": "Rule C · shifted",
+        "graph": {
+          "atoms": [
+            {
+              "id": "a",
+              "element": "C",
+              "xy": [
+                0.12,
+                0.55
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "b",
+              "element": "C",
+              "xy": [
+                0.22,
+                0.77
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "c",
+              "element": "C",
+              "xy": [
+                0.35,
+                0.75
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "d",
+              "element": "C",
+              "xy": [
+                0.41,
+                0.53
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "e",
+              "element": "C",
+              "xy": [
+                0.31,
+                0.3
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "f",
+              "element": "C",
+              "xy": [
+                0.18,
+                0.32
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "g",
+              "element": "C",
+              "xy": [
+                0.7,
+                0.82
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "h",
+              "element": "C",
+              "xy": [
+                0.83,
+                0.7999999999999999
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "i",
+              "element": "C",
+              "xy": [
+                0.89,
+                0.59
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "j",
+              "element": "C",
+              "xy": [
+                0.81,
+                0.38
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "k",
+              "element": "C",
+              "xy": [
+                0.68,
+                0.41000000000000003
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "l",
+              "element": "C",
+              "xy": [
+                0.62,
+                0.62
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "m",
+              "element": "C",
+              "xy": [
+                0.53,
+                0.66
+              ],
+              "part": "variable"
+            }
+          ],
+          "bonds": [
+            [
+              "a",
+              "b",
+              "double"
+            ],
+            [
+              "b",
+              "c",
+              "single"
+            ],
+            [
+              "c",
+              "d",
+              "double"
+            ],
+            [
+              "d",
+              "e",
+              "single"
+            ],
+            [
+              "e",
+              "f",
+              "double"
+            ],
+            [
+              "f",
+              "a",
+              "single"
+            ],
+            [
+              "g",
+              "h",
+              "double"
+            ],
+            [
+              "h",
+              "i",
+              "single"
+            ],
+            [
+              "i",
+              "j",
+              "double"
+            ],
+            [
+              "j",
+              "k",
+              "single"
+            ],
+            [
+              "k",
+              "l",
+              "double"
+            ],
+            [
+              "l",
+              "g",
+              "single"
+            ],
+            [
+              "d",
+              "m",
+              "single"
+            ],
+            [
+              "l",
+              "m",
+              "single"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "cand5",
+        "label": "Candidate 06",
+        "note": "Rule C · edge",
+        "graph": {
+          "atoms": [
+            {
+              "id": "a",
+              "element": "C",
+              "xy": [
+                0.12,
+                0.55
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "b",
+              "element": "C",
+              "xy": [
+                0.22,
+                0.77
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "c",
+              "element": "C",
+              "xy": [
+                0.35,
+                0.75
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "d",
+              "element": "C",
+              "xy": [
+                0.41,
+                0.53
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "e",
+              "element": "C",
+              "xy": [
+                0.31,
+                0.3
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "f",
+              "element": "C",
+              "xy": [
+                0.18,
+                0.32
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "g",
+              "element": "C",
+              "xy": [
+                0.7,
+                0.6799999999999999
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "h",
+              "element": "C",
+              "xy": [
+                0.83,
+                0.6599999999999999
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "i",
+              "element": "C",
+              "xy": [
+                0.89,
+                0.45
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "j",
+              "element": "C",
+              "xy": [
+                0.81,
+                0.24000000000000002
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "k",
+              "element": "C",
+              "xy": [
+                0.68,
+                0.27
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "l",
+              "element": "C",
+              "xy": [
+                0.62,
+                0.48000000000000004
+              ],
+              "part": "fixed"
+            },
+            {
+              "id": "m",
+              "element": "C",
+              "xy": [
+                0.53,
+                0.61
+              ],
+              "part": "variable"
+            }
+          ],
+          "bonds": [
+            [
+              "a",
+              "b",
+              "double"
+            ],
+            [
+              "b",
+              "c",
+              "single"
+            ],
+            [
+              "c",
+              "d",
+              "double"
+            ],
+            [
+              "d",
+              "e",
+              "single"
+            ],
+            [
+              "e",
+              "f",
+              "double"
+            ],
+            [
+              "f",
+              "a",
+              "single"
+            ],
+            [
+              "g",
+              "h",
+              "double"
+            ],
+            [
+              "h",
+              "i",
+              "single"
+            ],
+            [
+              "i",
+              "j",
+              "double"
+            ],
+            [
+              "j",
+              "k",
+              "single"
+            ],
+            [
+              "k",
+              "l",
+              "double"
+            ],
+            [
+              "l",
+              "g",
+              "single"
+            ],
+            [
+              "d",
+              "m",
+              "single"
+            ],
+            [
+              "k",
+              "m",
+              "single"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "style": {
+    "ink": "#213440",
+    "gray": "#506575",
+    "rule": "#B8C9CF",
+    "pale": "#F0F5F4",
+    "fixed": "#489AA7",
+    "variable": "#D99E62",
+    "changed": "#A97086",
+    "stroke_pt": 0.85
+  }
+}

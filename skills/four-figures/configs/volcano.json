@@ -1,0 +1,381 @@
+{
+  "method": "volcano",
+  "module": "omics",
+  "title": "Effect size and adjusted significance",
+  "width_mm": 159,
+  "height_mm": 96,
+  "data": {
+    "xlim": [
+      -3.25,
+      3.25
+    ],
+    "ylim": [
+      0,
+      4.2
+    ],
+    "x_label": "log₂ fold change",
+    "y_label": "−log₁₀ q",
+    "significance": "q",
+    "adjustment": "Illustrative BH-adjusted q",
+    "contrast": "Comparison / Reference",
+    "q_threshold": 0.05,
+    "effect_threshold": 1,
+    "rows": [
+      {
+        "id": "Feature 1",
+        "effect": 0,
+        "q": 0.2630268
+      },
+      {
+        "id": "Feature 2",
+        "effect": 1.7967,
+        "q": 0.0217928
+      },
+      {
+        "id": "Feature 3",
+        "effect": 1.8309,
+        "q": 0.0029802
+      },
+      {
+        "id": "Feature 4",
+        "effect": 0.2662,
+        "q": 0.179291
+      },
+      {
+        "id": "Feature 5",
+        "effect": -1.0169,
+        "q": 0.4878874
+      },
+      {
+        "id": "Feature 6",
+        "effect": -0.5286,
+        "q": 0.1168865
+      },
+      {
+        "id": "Feature 7",
+        "effect": 1.1664,
+        "q": 0.0226859
+      },
+      {
+        "id": "Feature 8",
+        "effect": 2.0793,
+        "q": 0.0045392
+      },
+      {
+        "id": "Feature 9",
+        "effect": 1.0206,
+        "q": 0.1585485
+      },
+      {
+        "id": "Feature 10",
+        "effect": -1.0553,
+        "q": 0.186109
+      },
+      {
+        "id": "Feature 11",
+        "effect": -2.0798,
+        "q": 0.0015708
+      },
+      {
+        "id": "Feature 12",
+        "effect": -1.1359,
+        "q": 0.0283575
+      },
+      {
+        "id": "Feature 13",
+        "effect": 0.5536,
+        "q": 0.2919391
+      },
+      {
+        "id": "Feature 14",
+        "effect": 1.0074,
+        "q": 0.0887815
+      },
+      {
+        "id": "Feature 15",
+        "effect": -0.2992,
+        "q": 0.3050305
+      },
+      {
+        "id": "Feature 16",
+        "effect": -1.8488,
+        "q": 0.0036148
+      },
+      {
+        "id": "Feature 17",
+        "effect": -1.7764,
+        "q": 0.0484477
+      },
+      {
+        "id": "Feature 18",
+        "effect": 0.0401,
+        "q": 0.534367
+      },
+      {
+        "id": "Feature 19",
+        "effect": 1.8164,
+        "q": 0.0041043
+      },
+      {
+        "id": "Feature 20",
+        "effect": 1.8125,
+        "q": 0.0056368
+      },
+      {
+        "id": "Feature 21",
+        "effect": 0.2333,
+        "q": 0.2545238
+      },
+      {
+        "id": "Feature 22",
+        "effect": -1.0257,
+        "q": 0.1676748
+      },
+      {
+        "id": "Feature 23",
+        "effect": -0.5032,
+        "q": 0.2274393
+      },
+      {
+        "id": "Feature 24",
+        "effect": 1.1965,
+        "q": 0.0126732
+      },
+      {
+        "id": "Feature 25",
+        "effect": 2.0781,
+        "q": 0.0168887
+      },
+      {
+        "id": "Feature 26",
+        "effect": 0.9856,
+        "q": 0.3029212
+      },
+      {
+        "id": "Feature 27",
+        "effect": -1.0895,
+        "q": 0.0320255
+      },
+      {
+        "id": "Feature 28",
+        "effect": -2.0796,
+        "q": 0.003406
+      },
+      {
+        "id": "Feature 29",
+        "effect": -1.1051,
+        "q": 0.0401791
+      },
+      {
+        "id": "Feature 30",
+        "effect": 0.578,
+        "q": 0.3702346
+      },
+      {
+        "id": "Feature 31",
+        "effect": 0.9972,
+        "q": 0.0799282
+      },
+      {
+        "id": "Feature 32",
+        "effect": -0.3323,
+        "q": 0.1122237
+      },
+      {
+        "id": "Feature 33",
+        "effect": -1.8661,
+        "q": 0.0153759
+      },
+      {
+        "id": "Feature 34",
+        "effect": -1.7554,
+        "q": 0.1947518
+      },
+      {
+        "id": "Feature 35",
+        "effect": 0.0801,
+        "q": 0.2871176
+      },
+      {
+        "id": "Feature 36",
+        "effect": 1.8354,
+        "q": 0.005219
+      },
+      {
+        "id": "Feature 37",
+        "effect": 1.7934,
+        "q": 0.0056851
+      },
+      {
+        "id": "Feature 38",
+        "effect": 0.2006,
+        "q": 0.4503572
+      },
+      {
+        "id": "Feature 39",
+        "effect": -1.0338,
+        "q": 0.0886159
+      },
+      {
+        "id": "Feature 40",
+        "effect": -0.4774,
+        "q": 0.0891326
+      },
+      {
+        "id": "Feature 41",
+        "effect": 1.2264,
+        "q": 0.0420722
+      },
+      {
+        "id": "Feature 42",
+        "effect": 2.0761,
+        "q": 0.0497358
+      },
+      {
+        "id": "Feature 43",
+        "effect": 0.9502,
+        "q": 0.149098
+      },
+      {
+        "id": "Feature 44",
+        "effect": -1.1234,
+        "q": 0.0275162
+      },
+      {
+        "id": "Feature 45",
+        "effect": -2.0786,
+        "q": 0.001856
+      },
+      {
+        "id": "Feature 46",
+        "effect": -1.0741,
+        "q": 0.2241804
+      },
+      {
+        "id": "Feature 47",
+        "effect": 0.602,
+        "q": 0.1752136
+      },
+      {
+        "id": "Feature 48",
+        "effect": 0.9864,
+        "q": 0.0377545
+      },
+      {
+        "id": "Feature 49",
+        "effect": -0.3654,
+        "q": 0.1967787
+      },
+      {
+        "id": "Feature 50",
+        "effect": -1.8827,
+        "q": 0.0217826
+      },
+      {
+        "id": "Feature 51",
+        "effect": -1.7337,
+        "q": 0.2191115
+      },
+      {
+        "id": "Feature 52",
+        "effect": 0.1201,
+        "q": 0.2472179
+      },
+      {
+        "id": "Feature 53",
+        "effect": 1.8537,
+        "q": 0.0028052
+      },
+      {
+        "id": "Feature 54",
+        "effect": 1.7738,
+        "q": 0.0371951
+      },
+      {
+        "id": "Feature 55",
+        "effect": 0.168,
+        "q": 0.2515846
+      },
+      {
+        "id": "Feature 56",
+        "effect": -1.0413,
+        "q": 0.0618502
+      },
+      {
+        "id": "Feature 57",
+        "effect": -0.4511,
+        "q": 0.1133141
+      },
+      {
+        "id": "Feature 58",
+        "effect": 1.256,
+        "q": 0.0312947
+      },
+      {
+        "id": "Feature 59",
+        "effect": 2.0734,
+        "q": 0.6962163
+      },
+      {
+        "id": "Feature 60",
+        "effect": 0.9144,
+        "q": 0.0532592
+      },
+      {
+        "id": "Feature 61",
+        "effect": -1.1568,
+        "q": 0.0206167
+      },
+      {
+        "id": "Feature 62",
+        "effect": -2.0768,
+        "q": 0.0071663
+      },
+      {
+        "id": "Feature 63",
+        "effect": -1.0428,
+        "q": 0.2058146
+      },
+      {
+        "id": "Feature 64",
+        "effect": 0.6256,
+        "q": 0.2568647
+      },
+      {
+        "id": "Feature 65",
+        "effect": 0.9749,
+        "q": 0.0242928
+      },
+      {
+        "id": "Feature 66",
+        "effect": -2.82,
+        "q": 0.00022,
+        "offset": [
+          7,
+          5
+        ]
+      },
+      {
+        "id": "Feature 67",
+        "effect": 2.71,
+        "q": 0.00032,
+        "offset": [
+          -7,
+          6
+        ]
+      }
+    ],
+    "note": "Dashed thresholds mark |effect| = 1 and q = 0.05. Shapes identify the threshold classes."
+  },
+  "style": {
+    "body_pt": 8,
+    "tick_pt": 7,
+    "marker_pt": 5.7,
+    "axis_pt": 0.65,
+    "colors": {
+      "lower": "#2E7593",
+      "higher": "#AD435E",
+      "other": "#AAB6BE"
+    }
+  }
+}

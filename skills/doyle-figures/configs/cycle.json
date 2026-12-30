@@ -1,0 +1,304 @@
+{
+  "title": "Proposed catalytic cycle",
+  "credit": "Synthetic example  ·  schematic catalytic cycle only  ·  ligation and speciation simplified",
+  "cycle": [
+    "Pd0",
+    "OA",
+    "TM"
+  ],
+  "nodes": [
+    {
+      "id": "Pd0",
+      "xy": [
+        255,
+        66
+      ],
+      "label": "L₂Pd(0)",
+      "code": "I",
+      "fragments": []
+    },
+    {
+      "id": "OA",
+      "xy": [
+        377,
+        177
+      ],
+      "label": "Pd",
+      "code": "II",
+      "fragments": [
+        [
+          -29,
+          16,
+          "L",
+          0
+        ],
+        [
+          -29,
+          -16,
+          "L",
+          0
+        ],
+        [
+          29,
+          16,
+          "Br",
+          0
+        ],
+        [
+          35,
+          -20,
+          "Ph",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "TM",
+      "xy": [
+        133,
+        177
+      ],
+      "label": "Pd",
+      "code": "III",
+      "fragments": [
+        [
+          -29,
+          16,
+          "L",
+          0
+        ],
+        [
+          -29,
+          -16,
+          "L",
+          0
+        ],
+        [
+          29,
+          16,
+          "Me",
+          2
+        ],
+        [
+          35,
+          -20,
+          "Ph",
+          1
+        ]
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "Pd0",
+      "to": "OA",
+      "kind": "forward",
+      "curve": [
+        [
+          287,
+          66
+        ],
+        [
+          329,
+          66
+        ],
+        [
+          373,
+          93
+        ],
+        [
+          375,
+          145
+        ]
+      ],
+      "label": "Oxidative addition",
+      "at": [
+        430,
+        103
+      ]
+    },
+    {
+      "from": "OA",
+      "to": "TM",
+      "kind": "forward",
+      "curve": [
+        [
+          346,
+          200
+        ],
+        [
+          316,
+          257
+        ],
+        [
+          194,
+          257
+        ],
+        [
+          164,
+          200
+        ]
+      ],
+      "label": "Transmetalation",
+      "at": [
+        255,
+        227
+      ]
+    },
+    {
+      "from": "TM",
+      "to": "Pd0",
+      "kind": "forward",
+      "curve": [
+        [
+          135,
+          145
+        ],
+        [
+          137,
+          93
+        ],
+        [
+          181,
+          66
+        ],
+        [
+          223,
+          66
+        ]
+      ],
+      "label": "Reductive elimination",
+      "at": [
+        76,
+        103
+      ]
+    }
+  ],
+  "branches": [
+    {
+      "curve": [
+        [
+          417,
+          58
+        ],
+        [
+          390,
+          58
+        ],
+        [
+          375,
+          75
+        ],
+        [
+          363,
+          103
+        ]
+      ],
+      "kind": "in",
+      "xy": [
+        444,
+        58
+      ],
+      "ring": "Br",
+      "color": 0
+    },
+    {
+      "curve": [
+        [
+          301,
+          271
+        ],
+        [
+          291,
+          264
+        ],
+        [
+          277,
+          247
+        ],
+        [
+          271,
+          243
+        ]
+      ],
+      "kind": "in",
+      "xy": [
+        326,
+        271
+      ],
+      "text": "MeZnBr",
+      "color": 2
+    },
+    {
+      "curve": [
+        [
+          240,
+          243
+        ],
+        [
+          234,
+          249
+        ],
+        [
+          220,
+          264
+        ],
+        [
+          209,
+          271
+        ]
+      ],
+      "kind": "out",
+      "xy": [
+        190,
+        271
+      ],
+      "text": "ZnBr₂",
+      "color": 0
+    },
+    {
+      "curve": [
+        [
+          147,
+          103
+        ],
+        [
+          135,
+          75
+        ],
+        [
+          120,
+          58
+        ],
+        [
+          93,
+          58
+        ]
+      ],
+      "kind": "out",
+      "xy": [
+        42,
+        58
+      ],
+      "ring": "Me",
+      "color": 2
+    }
+  ],
+  "notes": [
+    {
+      "at": [
+        255,
+        142
+      ],
+      "text": "Pd(0) / Pd(II)",
+      "bold": true
+    },
+    {
+      "at": [
+        255,
+        158
+      ],
+      "text": "C–C cross-coupling"
+    }
+  ]
+}

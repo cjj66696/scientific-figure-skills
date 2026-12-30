@@ -1,0 +1,77 @@
+{
+  "method": "enrichment",
+  "module": "omics",
+  "title": "Pathway enrichment",
+  "width_mm": 172,
+  "height_mm": 101,
+  "data": {
+    "xlim": [
+      0,
+      0.39
+    ],
+    "ylim": [
+      -0.7,
+      5.7
+    ],
+    "x_label": "Matched / tested features",
+    "significance": "q",
+    "adjustment": "Illustrative BH-adjusted q",
+    "background": "Shared feature universe",
+    "note": "Per-term counts and denominators are supplied. Color encodes adjusted q.",
+    "rows": [
+      {
+        "term": "Stress response",
+        "count": 9,
+        "denominator": 53,
+        "q": 0.032
+      },
+      {
+        "term": "Cofactor metabolism",
+        "count": 12,
+        "denominator": 49,
+        "q": 0.015
+      },
+      {
+        "term": "Membrane transport",
+        "count": 20,
+        "denominator": 89,
+        "q": 0.0089
+      },
+      {
+        "term": "Carbohydrate metabolism",
+        "count": 23,
+        "denominator": 90,
+        "q": 0.0012
+      },
+      {
+        "term": "Ion homeostasis",
+        "count": 13,
+        "denominator": 45,
+        "q": 0.00072
+      },
+      {
+        "term": "Redox homeostasis",
+        "count": 29,
+        "denominator": 88,
+        "q": 0.00015
+      }
+    ]
+  },
+  "style": {
+    "body_pt": 8,
+    "tick_pt": 7,
+    "marker_pt": 5.7,
+    "axis_pt": 0.65,
+    "area_per_count": 3.8,
+    "size_keys": [
+      10,
+      20,
+      30
+    ],
+    "cmap": "magma_r",
+    "color_limits": [
+      1,
+      4.5
+    ]
+  }
+}

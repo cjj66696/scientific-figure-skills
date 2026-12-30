@@ -1,0 +1,99 @@
+{
+  "method": "network",
+  "module": "omics",
+  "title": "Abundance mapped onto a proposed pathway",
+  "width_mm": 167,
+  "height_mm": 91,
+  "data": {
+    "effect_encoding": "abundance",
+    "edge_meaning": "proposed relationship",
+    "nodes": [
+      {
+        "id": "input",
+        "label": "Input pool",
+        "pos": [
+          0.146,
+          0.68
+        ],
+        "state": "neutral",
+        "effect": 0
+      },
+      {
+        "id": "inter",
+        "label": "Intermediate",
+        "pos": [
+          0.49,
+          0.68
+        ],
+        "state": "higher",
+        "effect": 0.83
+      },
+      {
+        "id": "output",
+        "label": "Output pool",
+        "pos": [
+          0.847,
+          0.68
+        ],
+        "state": "higher",
+        "effect": 1.25
+      },
+      {
+        "id": "branch",
+        "label": "Side pool",
+        "pos": [
+          0.49,
+          0.26
+        ],
+        "state": "missing",
+        "effect": null
+      },
+      {
+        "id": "byprod",
+        "label": "Side product",
+        "pos": [
+          0.847,
+          0.26
+        ],
+        "state": "lower",
+        "effect": -0.51
+      }
+    ],
+    "edges": [
+      {
+        "from": "input",
+        "to": "inter",
+        "kind": "step"
+      },
+      {
+        "from": "inter",
+        "to": "output",
+        "kind": "step"
+      },
+      {
+        "from": "inter",
+        "to": "branch",
+        "kind": "branch"
+      },
+      {
+        "from": "branch",
+        "to": "byprod",
+        "kind": "branch"
+      }
+    ],
+    "note": "Node colors show abundance direction. All arrows have equal width. The diagram lacks flux measurements."
+  },
+  "style": {
+    "body_pt": 8,
+    "tick_pt": 7,
+    "marker_pt": 5.7,
+    "axis_pt": 0.65,
+    "colors": {
+      "higher": "#E8CBD6",
+      "lower": "#D2E6F0",
+      "neutral": "#EEF1F3",
+      "missing": "#FFFFFF"
+    },
+    "branch_color": "#785C82"
+  }
+}

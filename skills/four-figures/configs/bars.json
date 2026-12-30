@@ -1,0 +1,42 @@
+{
+  "method": "bars",
+  "module": "benchmark",
+  "title": "Signed response by site",
+  "width_mm": 142,
+  "height_mm": 100,
+  "data": {
+    "labels": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7"
+    ],
+    "values": [
+      -0.36,
+      0.21,
+      0.48,
+      -0.24,
+      0.27,
+      -0.07,
+      -0.31
+    ],
+    "x_label": "Site",
+    "y_label": "Change from reference (a.u.)",
+    "limits": [
+      -0.6,
+      0.6
+    ]
+  },
+  "style": {
+    "colors": [
+      "#2765A4",
+      "#BC4838",
+      "#00978B"
+    ],
+    "stroke_pt": 1.18,
+    "label_pt": 8
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "method": "schedule",
+  "module": "benchmark",
+  "title": "Running work and idle time",
+  "width_mm": 158,
+  "height_mm": 94,
+  "data": {
+    "lanes": [
+      "Slot A",
+      "Slot B",
+      "Slot C"
+    ],
+    "unit": "h",
+    "horizon": 12,
+    "cut": 8.5,
+    "tasks": [
+      [
+        0,
+        0,
+        3,
+        2
+      ],
+      [
+        0,
+        4,
+        8,
+        2
+      ],
+      [
+        0,
+        9,
+        12,
+        2
+      ],
+      [
+        1,
+        0,
+        4,
+        4
+      ],
+      [
+        1,
+        4,
+        6,
+        4
+      ],
+      [
+        1,
+        6,
+        10,
+        4
+      ],
+      [
+        2,
+        0,
+        1,
+        1
+      ],
+      [
+        2,
+        2,
+        5,
+        1
+      ],
+      [
+        2,
+        5,
+        7,
+        1
+      ],
+      [
+        2,
+        7,
+        11,
+        1
+      ]
+    ]
+  },
+  "style": {
+    "colors": [
+      "#295789",
+      "#BD5056",
+      "#B4C7D9"
+    ],
+    "stroke_pt": 1.18,
+    "label_pt": 8
+  }
+}

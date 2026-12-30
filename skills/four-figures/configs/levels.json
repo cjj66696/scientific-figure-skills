@@ -1,0 +1,99 @@
+{
+  "method": "levels",
+  "module": "fragment",
+  "title": "Energy levels on a common reference",
+  "width_mm": 170,
+  "height_mm": 82,
+  "data": {
+    "unit": "Energy (eV)",
+    "limits": [
+      -6,
+      2
+    ],
+    "reference": 0,
+    "groups": [
+      {
+        "id": "A",
+        "label": "Parent",
+        "states": [
+          {
+            "id": "O1",
+            "label": "Occ.",
+            "energy": -5.12,
+            "occupied": true
+          },
+          {
+            "id": "V1",
+            "label": "Vac.",
+            "energy": -1.5,
+            "occupied": false
+          },
+          {
+            "id": "V2",
+            "label": "Vac.",
+            "energy": 0.92,
+            "occupied": false
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "label": "Perturbation 1",
+        "states": [
+          {
+            "id": "O1",
+            "label": "Occ.",
+            "energy": -4.81,
+            "occupied": true
+          },
+          {
+            "id": "V1",
+            "label": "Vac.",
+            "energy": -2.03,
+            "occupied": false
+          },
+          {
+            "id": "V2",
+            "label": "Vac.",
+            "energy": 1.16,
+            "occupied": false
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "label": "Perturbation 2",
+        "states": [
+          {
+            "id": "O1",
+            "label": "Occ.",
+            "energy": -5.39,
+            "occupied": true
+          },
+          {
+            "id": "V1",
+            "label": "Vac.",
+            "energy": -1.76,
+            "occupied": false
+          },
+          {
+            "id": "V2",
+            "label": "Vac.",
+            "energy": 1.5,
+            "occupied": false
+          }
+        ]
+      }
+    ]
+  },
+  "style": {
+    "ink": "#213440",
+    "gray": "#506575",
+    "rule": "#B8C9CF",
+    "pale": "#F0F5F4",
+    "fixed": "#3B637B",
+    "variable": "#A7504E",
+    "changed": "#A97086",
+    "stroke_pt": 0.85
+  }
+}

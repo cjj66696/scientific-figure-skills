@@ -1,0 +1,59 @@
+{
+  "width_mm": 180,
+  "dpi": 600,
+  "font": "DejaVu Sans",
+  "body_pt": 7.6,
+  "small_pt": 6.8,
+  "title_pt": 9,
+  "panel_pt": 10,
+  "plateau_pt": 1.35,
+  "connector_pt": 0.62,
+  "rule_pt": 0.5,
+  "bond_pt": 0.83,
+  "arrow_pt": 0.78,
+  "contact_pt": 1.12,
+  "axis_pt": 0.58,
+  "forming_dash": [
+    2.1,
+    1.55
+  ],
+  "breaking_dash": [
+    1.0,
+    1.8
+  ],
+  "dash_pt": [
+    2.4,
+    1.75
+  ],
+  "ink": "#151C24",
+  "quiet": "#4D5863",
+  "rule": "#BCC8CB",
+  "palette": "lagoon",
+  "palettes": {
+    "lagoon": [
+      "#007788",
+      "#646A79"
+    ],
+    "ocean_berry": [
+      "#18689D",
+      "#A13669"
+    ],
+    "indigo_amber": [
+      "#584390",
+      "#86550A"
+    ]
+  },
+  "atoms": {
+    "C": "#566576",
+    "H": "#EFF1F3",
+    "Cl": "#6BA84B",
+    "F": "#58B7BE",
+    "O": "#D64438",
+    "N": "#3A69B4",
+    "Br": "#954B35",
+    "P": "#E2851D",
+    "S": "#E1B132",
+    "Ni": "#549A67",
+    "Pd": "#878397"
+  }
+}

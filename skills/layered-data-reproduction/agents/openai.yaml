@@ -1,0 +1,4 @@
+interface:
+  display_name: "分层数据复现"
+  short_description: "按指定分层级别和环境依赖，将实验数据与统计绘图封装为独立 Notebook 复现包"
+  default_prompt: "使用 $layered-data-reproduction，根据我指定的复现分层级别和环境依赖，整理数据、生成分步 Notebook，并验证独立运行。"

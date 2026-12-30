@@ -1,0 +1,573 @@
+{
+  "passed": 32,
+  "failed": 0,
+  "reports": {
+    "acquisition": {
+      "method": "acquisition",
+      "labels": 24,
+      "general": [
+        "input/code hashes",
+        "three export hashes",
+        "text bounds",
+        "pairwise text boxes",
+        "PNG edge and DPI",
+        "SVG size and IDs",
+        "PDF size and fonts",
+        "illustration label"
+      ],
+      "specific": [
+        "eligible argmax",
+        "utility and mean profiles"
+      ]
+    },
+    "bars": {
+      "method": "bars",
+      "labels": 18,
+      "general": [
+        "input/code hashes",
+        "three export hashes",
+        "text bounds",
+        "pairwise text boxes",
+        "PNG edge and DPI",
+        "SVG size and IDs",
+        "PDF size and fonts",
+        "illustration label"
+      ],
+      "specific": [
+        "rectangle geometry from bars input",
+        "bounds and units"
+      ]
+    },
+    "curve": {
+      "method": "curve",
+      "labels": 19,
+      "general": [
+        "input/code hashes",
+        "three export hashes",
+        "text bounds",
+        "pairwise text boxes",
+        "PNG edge and DPI",
+        "SVG size and IDs",
+        "PDF size and fonts",
+        "illustration label"
+      ],
+      "specific": [
+        "all observed point coordinates",
+        "axes aspect"
+      ]
+    },
+    "distribution": {
+      "method": "distribution",
+      "labels": 27,
+      "general": [
+        "input/code hashes",
+        "three export hashes",
+        "text bounds",
+        "pairwise text boxes",
+        "PNG edge and DPI",
+        "SVG size and IDs",
+        "PDF size and fonts",
+        "illustration label"
+      ],
+      "specific": [
+        "Every observation and independent-unit median",
+        "Nested unit counts"
+      ]
+    },
+    "embedding": {
+      "method": "embedding",
+      "labels": 31,
+      "general": [
+        "input/code hashes",
+        "three export hashes",
+        "text bounds",
+        "pairwise text boxes",
+        "PNG edge and DPI",
+        "SVG size and IDs",
+        "PDF size and fonts",
+        "illustration label"
+      ],
+      "specific": [
+        "Point coordinates and group colors match input"
+      ]
+    },
+    "enrichment": {
+      "method": "enrichment",
+      "labels": 26,
+      "general": [
+        "input/code hashes",
+        "three export hashes",
+        "text bounds",
+        "pairwise text boxes",
+        "PNG edge and DPI",
+        "SVG size and IDs",
+        "PDF size and fonts",
+        "illustration label"
+      ],
+      "specific": [
+        "Ratios, q colors and marker size parameters match"
+      ]
+    },
+    "flow": {
+      "method": "flow",
+      "labels": 18,
+      "general": [
+        "input/code hashes",
+        "three export hashes",
+        "text bounds",
+        "pairwise text boxes",
+        "PNG edge and DPI",
+        "SVG size and IDs",
+        "PDF size and fonts",
+        "illustration label"
+      ],
+      "specific": [
+        "step order",
+        "feedback state"
+      ]
+    },
+    "front": {
+      "method": "front",
+      "labels": 18,
+      "general": [
+        "input/code hashes",
+        "three export hashes",
+        "text bounds",
+        "pairwise text boxes",
+        "PNG edge and DPI",
+        "SVG size and IDs",
+        "PDF size and fonts",
+        "illustration label"
+      ],
+      "specific": [
+        "all candidate coordinates",
+        "dominance recalculated"
+      ]
+    },
+    "grid": {
+      "method": "grid",
+      "labels": 16,
+      "general": [
+        "input/code hashes",
+        "three export hashes",
+        "text bounds",
+        "pairwise text boxes",
+        "PNG edge and DPI",
+        "SVG size and IDs",
+        "PDF size and fonts",
+        "illustration label"
+      ],
+      "specific": [
+        "card layout and exact labels",
+        "mapped atom and bond coordinates or raster aspect"
+      ]
+    },
+    "heat": {
+      "method": "heat",
+      "labels": 62,
+      "general": [
+        "input/code hashes",
+        "three export hashes",
+        "text bounds",
+        "pairwise text boxes",
+        "PNG edge and DPI",
+        "SVG size and IDs",
+        "PDF size and fonts",
+        "illustration label"
+      ],
+      "specific": [
+        "per-cell values",
+        "missing and imputed labels"
+      ]
+    },
+    "hist": {
+      "method": "hist",
+      "labels": 23,
+      "general": [
+        "input/code hashes",
+        "three export hashes",
+        "text bounds",
+        "pairwise text boxes",
+        "PNG edge and DPI",
+        "SVG size and IDs",
+        "PDF size and fonts",
+        "illustration label"
+      ],
+      "specific": [
+        "rectangle geometry from hist input",
+        "bounds and units"
+      ]
+    },
+    "interval": {
+      "method": "interval",
+      "labels": 13,
+      "general": [
+        "input/code hashes",
+        "three export hashes",
+        "text bounds",
+        "pairwise text boxes",
+        "PNG edge and DPI",
+        "SVG size and IDs",
+        "PDF size and fonts",
+        "illustration label"
+      ],
+      "specific": [
+        "estimate and interval coordinates"
+      ]
+    },
+    "landscape": {
+      "method": "landscape",
+      "labels": 25,
+      "general": [
+        "input/code hashes",
+        "three export hashes",
+        "text bounds",
+        "pairwise text boxes",
+        "PNG edge and DPI",
+        "SVG size and IDs",
+        "PDF size and fonts",
+        "illustration label"
+      ],
+      "specific": [
+        "Grid geometry, energies, masked cells and basin coordinates match"
+      ]
+    },
+    "levels": {
+      "method": "levels",
+      "labels": 23,
+      "general": [
+        "input/code hashes",
+        "three export hashes",
+        "text bounds",
+        "pairwise text boxes",
+        "PNG edge and DPI",
+        "SVG size and IDs",
+        "PDF size and fonts",
+        "illustration label"
+      ],
+      "specific": [
+        "energy-scaled plateaux, numeric labels and reference datum"
+      ]
+    },
+    "micro": {
+      "method": "micro",
+      "labels": 11,
+      "general": [
+        "input/code hashes",
+        "three export hashes",
+        "text bounds",
+        "pairwise text boxes",
+        "PNG edge and DPI",
+        "SVG size and IDs",
+        "PDF size and fonts",
+        "illustration label"
+      ],
+      "specific": [
+        "Channel and registered merge rasters",
+        "Physical scale bar length"
+      ]
+    },
+    "motion": {
+      "method": "motion",
+      "labels": 25,
+      "general": [
+        "input/code hashes",
+        "three export hashes",
+        "text bounds",
+        "pairwise text boxes",
+        "PNG edge and DPI",
+        "SVG size and IDs",
+        "PDF size and fonts",
+        "illustration label"
+      ],
+      "specific": [
+        "frame timestamps",
+        "measured and predicted line coordinates",
+        "frame-to-point alignment"
+      ]
+    },
+    "network": {
+      "method": "network",
+      "labels": 16,
+      "general": [
+        "input/code hashes",
+        "three export hashes",
+        "text bounds",
+        "pairwise text boxes",
+        "PNG edge and DPI",
+        "SVG size and IDs",
+        "PDF size and fonts",
+        "illustration label"
+      ],
+      "specific": [
+        "Node positions, abundance labels and edge direction/styles match"
+      ]
+    },
+    "paired": {
+      "method": "paired",
+      "labels": 24,
+      "general": [
+        "input/code hashes",
+        "three export hashes",
+        "text bounds",
+        "pairwise text boxes",
+        "PNG edge and DPI",
+        "SVG size and IDs",
+        "PDF size and fonts",
+        "illustration label"
+      ],
+      "specific": [
+        "matched point coordinates and signed differences"
+      ]
+    },
+    "parity": {
+      "method": "parity",
+      "labels": 18,
+      "general": [
+        "input/code hashes",
+        "three export hashes",
+        "text bounds",
+        "pairwise text boxes",
+        "PNG edge and DPI",
+        "SVG size and IDs",
+        "PDF size and fonts",
+        "illustration label"
+      ],
+      "specific": [
+        "all observed point coordinates",
+        "axes aspect"
+      ]
+    },
+    "scatter": {
+      "method": "scatter",
+      "labels": 20,
+      "general": [
+        "input/code hashes",
+        "three export hashes",
+        "text bounds",
+        "pairwise text boxes",
+        "PNG edge and DPI",
+        "SVG size and IDs",
+        "PDF size and fonts",
+        "illustration label"
+      ],
+      "specific": [
+        "Point coordinates and group colors match input"
+      ]
+    },
+    "schedule": {
+      "method": "schedule",
+      "labels": 15,
+      "general": [
+        "input/code hashes",
+        "three export hashes",
+        "text bounds",
+        "pairwise text boxes",
+        "PNG edge and DPI",
+        "SVG size and IDs",
+        "PDF size and fonts",
+        "illustration label"
+      ],
+      "specific": [
+        "rectangle geometry from schedule input",
+        "bounds and units"
+      ]
+    },
+    "schema": {
+      "method": "schema",
+      "labels": 26,
+      "general": [
+        "input/code hashes",
+        "three export hashes",
+        "text bounds",
+        "pairwise text boxes",
+        "PNG edge and DPI",
+        "SVG size and IDs",
+        "PDF size and fonts",
+        "illustration label"
+      ],
+      "specific": [
+        "two response profiles",
+        "central states"
+      ]
+    },
+    "skeleton": {
+      "method": "skeleton",
+      "labels": 14,
+      "general": [
+        "input/code hashes",
+        "three export hashes",
+        "text bounds",
+        "pairwise text boxes",
+        "PNG edge and DPI",
+        "SVG size and IDs",
+        "PDF size and fonts",
+        "illustration label"
+      ],
+      "specific": [
+        "Registered raster and scale",
+        "Every centerline and node location"
+      ]
+    },
+    "snapshots": {
+      "method": "snapshots",
+      "labels": 12,
+      "general": [
+        "input/code hashes",
+        "three export hashes",
+        "text bounds",
+        "pairwise text boxes",
+        "PNG edge and DPI",
+        "SVG size and IDs",
+        "PDF size and fonts",
+        "illustration label"
+      ],
+      "specific": [
+        "card layout and exact labels",
+        "mapped atom and bond coordinates or raster aspect"
+      ]
+    },
+    "space": {
+      "method": "space",
+      "labels": 24,
+      "general": [
+        "input/code hashes",
+        "three export hashes",
+        "text bounds",
+        "pairwise text boxes",
+        "PNG edge and DPI",
+        "SVG size and IDs",
+        "PDF size and fonts",
+        "illustration label"
+      ],
+      "specific": [
+        "candidate coordinates by family",
+        "selected subset"
+      ]
+    },
+    "spectrum": {
+      "method": "spectrum",
+      "labels": 33,
+      "general": [
+        "input/code hashes",
+        "three export hashes",
+        "text bounds",
+        "pairwise text boxes",
+        "PNG edge and DPI",
+        "SVG size and IDs",
+        "PDF size and fonts",
+        "illustration label"
+      ],
+      "specific": [
+        "Every observed spectral coordinate and missing segment matches"
+      ]
+    },
+    "stack": {
+      "method": "stack",
+      "labels": 9,
+      "general": [
+        "input/code hashes",
+        "three export hashes",
+        "text bounds",
+        "pairwise text boxes",
+        "PNG edge and DPI",
+        "SVG size and IDs",
+        "PDF size and fonts",
+        "illustration label"
+      ],
+      "specific": [
+        "shared projection, layer positions and state labels"
+      ]
+    },
+    "structure": {
+      "method": "structure",
+      "labels": 13,
+      "general": [
+        "input/code hashes",
+        "three export hashes",
+        "text bounds",
+        "pairwise text boxes",
+        "PNG edge and DPI",
+        "SVG size and IDs",
+        "PDF size and fonts",
+        "illustration label"
+      ],
+      "specific": [
+        "card layout and exact labels",
+        "mapped atom and bond coordinates or raster aspect"
+      ]
+    },
+    "table": {
+      "method": "table",
+      "labels": 39,
+      "general": [
+        "input/code hashes",
+        "three export hashes",
+        "text bounds",
+        "pairwise text boxes",
+        "PNG edge and DPI",
+        "SVG size and IDs",
+        "PDF size and fonts",
+        "illustration label"
+      ],
+      "specific": [
+        "all field values",
+        "row identifiers"
+      ]
+    },
+    "trace": {
+      "method": "trace",
+      "labels": 27,
+      "general": [
+        "input/code hashes",
+        "three export hashes",
+        "text bounds",
+        "pairwise text boxes",
+        "PNG edge and DPI",
+        "SVG size and IDs",
+        "PDF size and fonts",
+        "illustration label"
+      ],
+      "specific": [
+        "Every raw trace vertex and pointwise mean",
+        "Independent unit counts"
+      ]
+    },
+    "volcano": {
+      "method": "volcano",
+      "labels": 21,
+      "general": [
+        "input/code hashes",
+        "three export hashes",
+        "text bounds",
+        "pairwise text boxes",
+        "PNG edge and DPI",
+        "SVG size and IDs",
+        "PDF size and fonts",
+        "illustration label"
+      ],
+      "specific": [
+        "Effect and q coordinates, threshold lines and category colors match"
+      ]
+    },
+    "volume": {
+      "method": "volume",
+      "labels": 15,
+      "general": [
+        "input/code hashes",
+        "three export hashes",
+        "text bounds",
+        "pairwise text boxes",
+        "PNG edge and DPI",
+        "SVG size and IDs",
+        "PDF size and fonts",
+        "illustration label"
+      ],
+      "specific": [
+        "Orthogonal sections and projection raster samples",
+        "Plane locations and physical calibration"
+      ]
+    }
+  },
+  "errors": {}
+}

@@ -1,0 +1,60 @@
+{
+  "style": "style.json",
+  "illustrative": true,
+  "palette": "ocean_berry",
+  "energy": {
+    "csv": "../assets/fork.csv",
+    "title": "Two outcomes from one reference",
+    "reference": "Q",
+    "unit": "kJ/mol",
+    "limits": [
+      -44,
+      62
+    ],
+    "ticks": [
+      -40,
+      -20,
+      0,
+      20,
+      40,
+      60
+    ],
+    "level_pt": 32,
+    "paths": [
+      {
+        "name": "Path 1",
+        "states": [
+          "Q",
+          "Low",
+          "End1"
+        ]
+      },
+      {
+        "name": "Path 2",
+        "states": [
+          "Q",
+          "High",
+          "End2"
+        ]
+      }
+    ],
+    "barriers": [
+      [
+        "Q",
+        "Low"
+      ],
+      [
+        "Q",
+        "High"
+      ]
+    ],
+    "difference": [
+      "Low",
+      "High"
+    ],
+    "credit": "Synthetic example  ·  common starting state  ·  arbitrary values"
+  },
+  "outputs": {
+    "05-fork": "energy"
+  }
+}

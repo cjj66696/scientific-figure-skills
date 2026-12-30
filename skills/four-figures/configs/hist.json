@@ -1,0 +1,73 @@
+{
+  "method": "hist",
+  "module": "benchmark",
+  "title": "Observed task durations",
+  "width_mm": 144,
+  "height_mm": 108,
+  "data": {
+    "edges": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14
+    ],
+    "x_label": "Elapsed time (h)",
+    "y_label": "Completed tasks",
+    "series": [
+      {
+        "name": "Pool A",
+        "values": [
+          0.6,
+          1,
+          1.2,
+          2,
+          2.2,
+          2.7,
+          3,
+          3.2,
+          3.5,
+          3.6,
+          4.5,
+          5.3,
+          5.6,
+          6.8,
+          8.1,
+          10.1,
+          13.1
+        ]
+      },
+      {
+        "name": "Pool B",
+        "values": [
+          1,
+          2.5,
+          2.8,
+          4,
+          4.2,
+          4.8,
+          6.3,
+          6.6,
+          6.9,
+          7.8,
+          9.2,
+          9.5,
+          11.2,
+          13.9
+        ]
+      }
+    ]
+  },
+  "style": {
+    "colors": [
+      "#346AB1",
+      "#B45A35",
+      "#007177"
+    ],
+    "stroke_pt": 1.18,
+    "label_pt": 8
+  }
+}

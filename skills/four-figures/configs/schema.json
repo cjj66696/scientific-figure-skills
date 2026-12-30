@@ -1,0 +1,49 @@
+{
+  "method": "schema",
+  "module": "benchmark",
+  "title": "Conditions, response and readout",
+  "width_mm": 180,
+  "height_mm": 75,
+  "data": {
+    "labels": [
+      "Input",
+      "Mechanism sketch",
+      "Output"
+    ],
+    "left": [
+      0.1,
+      0.22,
+      0.41,
+      0.6,
+      0.75,
+      0.72,
+      0.48,
+      0.4
+    ],
+    "right": [
+      0.14,
+      0.19,
+      0.26,
+      0.3,
+      0.5,
+      0.75,
+      0.74,
+      0.83
+    ],
+    "middle": [
+      "State A",
+      "State B",
+      "Route 1",
+      "Route 2"
+    ]
+  },
+  "style": {
+    "colors": [
+      "#470B6A",
+      "#BF6D00",
+      "#536577"
+    ],
+    "stroke_pt": 1.18,
+    "label_pt": 8
+  }
+}

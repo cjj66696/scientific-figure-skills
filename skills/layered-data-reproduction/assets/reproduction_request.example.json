@@ -1,0 +1,28 @@
+{
+  "task": "复算合成电压计数据的分组偏差并导出示意图",
+  "layers": [
+    "raw_to_features",
+    "features_to_statistics",
+    "statistics_to_figures"
+  ],
+  "input_boundary": "从两批模拟电压计读数开始，额定电压和换算系数由合成演示预设。",
+  "environment": {
+    "mode": "existing",
+    "dependency_source": {
+      "kind": "existing_interpreter",
+      "value": "Python 3.10+ with Matplotlib and a Jupyter-compatible kernel"
+    },
+    "network": "not_needed"
+  },
+  "experiments": [
+    "电压计相对额定值的有符号偏差"
+  ],
+  "figure_export": {
+    "formats": [
+      "svg",
+      "png",
+      "pdf"
+    ],
+    "dpi": 180
+  }
+}

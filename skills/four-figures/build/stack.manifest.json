@@ -1,0 +1,87 @@
+{
+  "inputs": {
+    "config": "b8ebedfa855da64de3db52929a93a805e9325474e030970188ff1004bdf4d8b8",
+    "assets": {},
+    "engine": "3d0e5f52d047d53825b161d7a05bb368afabe326522e1743198b1c607e478e18",
+    "module": "a8c7ef976c67729b0771b63f7fc70378105c015432d67380c07dabbcf4d679d2"
+  },
+  "files": {
+    "stack.svg": "f1e49ddca59d04373c0736d34ebe4ce5b8a2e301cdc2499f012f0cf50c9ab096",
+    "stack.pdf": "d345ee117700deeb2b4155f6dbf9c05381095a6238b06d2b9cb1de1825c64b5c",
+    "stack.png": "a692211711bd422e592a4f8599063251e159f67aef4e824b734d2c593b466635"
+  },
+  "method": "stack",
+  "text_pt": [
+    [
+      "Single layer",
+      71.605,
+      148.624,
+      124.363,
+      156.624
+    ],
+    [
+      "1 layer",
+      85.734,
+      27.443,
+      110.234,
+      34.625
+    ],
+    [
+      "Registered stack",
+      202.695,
+      148.624,
+      279.195,
+      156.624
+    ],
+    [
+      "3 layers",
+      226.945,
+      27.443,
+      254.945,
+      34.625
+    ],
+    [
+      "Slipped stack",
+      353.656,
+      148.624,
+      414.156,
+      156.624
+    ],
+    [
+      "3 layers",
+      369.906,
+      27.443,
+      397.906,
+      34.625
+    ],
+    [
+      "Shared orthographic view",
+      30.793,
+      16.456,
+      122.137,
+      23.637
+    ],
+    [
+      "Single layer and two stacking arrangements",
+      11.339,
+      172.449,
+      263.034,
+      182.449
+    ],
+    [
+      "ILLUSTRATIVE ONLY",
+      398.809,
+      174.199,
+      470.551,
+      180.699
+    ]
+  ],
+  "software": {
+    "python": "3.14.5",
+    "matplotlib": "3.11.2",
+    "numpy": "2.5.5",
+    "pillow": "13.0.0",
+    "pymupdf": "2.3"
+  },
+  "dpi": 450
+}

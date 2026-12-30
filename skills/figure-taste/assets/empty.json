@@ -1,0 +1,12 @@
+{
+  "schema": "figure-taste-v1",
+  "target": {
+    "task": "journal",
+    "kind": "line"
+  },
+  "defaults": {
+    "width_mm": 140
+  },
+  "required": {},
+  "events": []
+}

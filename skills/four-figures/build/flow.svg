@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="510.23622pt" height="201.259843pt" viewBox="0 0 510.23622 201.259843" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2000-01-01T00:00:00+00:00</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 201.259843 
+L 510.23622 201.259843 
+L 510.23622 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="return">
+    <path d="M 444.925984 145.470614 
+L 444.925984 176.947654 
+L 65.310236 176.947654 
+" clip-path="url(#p3e4097807c)" style="fill: none; stroke: #007e81; stroke-width: 0.85; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #114670" x="65.310236" y="75.793989" transform="rotate(-0 65.310236 75.793989)">01</text>
+   </g>
+   <g id="node-0">
+    <text style="font-weight: 700; font-size: 8.7px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #114670" x="65.310236" y="106.673907" transform="rotate(-0 65.310236 106.673907)">Select</text>
+   </g>
+   <g id="note-0">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #495a67" x="65.310236" y="132.235011" transform="rotate(-0 65.310236 132.235011)">Eligible pool</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #114670" x="160.214173" y="75.793989" transform="rotate(-0 160.214173 75.793989)">02</text>
+   </g>
+   <g id="node-1">
+    <text style="font-weight: 700; font-size: 8.7px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #114670" x="160.214173" y="106.673907" transform="rotate(-0 160.214173 106.673907)">Assign</text>
+   </g>
+   <g id="note-1">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #495a67" x="160.214173" y="132.235011" transform="rotate(-0 160.214173 132.235011)">Task log</text>
+   </g>
+   <g id="patch_2">
+    <path d="M 94.730457 104.413606 
+Q 112.762205 104.413606 129.921886 104.413606 
+" style="fill: none; stroke: #495a67; stroke-width: 0.78; stroke-linecap: round"/>
+    <path d="M 126.721886 102.813606 
+L 129.921886 104.413606 
+L 126.721886 106.013606 
+z
+" style="fill: #495a67; stroke: #495a67; stroke-width: 0.78; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #114670" x="255.11811" y="75.793989" transform="rotate(-0 255.11811 75.793989)">03</text>
+   </g>
+   <g id="node-2">
+    <text style="font-weight: 700; font-size: 8.7px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #114670" x="255.11811" y="106.673907" transform="rotate(-0 255.11811 106.673907)">Observe</text>
+   </g>
+   <g id="note-2">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #495a67" x="255.11811" y="132.235011" transform="rotate(-0 255.11811 132.235011)">Readout</text>
+   </g>
+   <g id="patch_3">
+    <path d="M 189.634394 104.413606 
+Q 207.666142 104.413606 224.825823 104.413606 
+" style="fill: none; stroke: #495a67; stroke-width: 0.78; stroke-linecap: round"/>
+    <path d="M 221.625823 102.813606 
+L 224.825823 104.413606 
+L 221.625823 106.013606 
+z
+" style="fill: #495a67; stroke: #495a67; stroke-width: 0.78; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #114670" x="350.022047" y="75.793989" transform="rotate(-0 350.022047 75.793989)">04</text>
+   </g>
+   <g id="node-3">
+    <text style="font-weight: 700; font-size: 8.7px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #114670" x="350.022047" y="106.673907" transform="rotate(-0 350.022047 106.673907)">Verify</text>
+   </g>
+   <g id="note-3">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #495a67" x="350.022047" y="132.235011" transform="rotate(-0 350.022047 132.235011)">Quality gate</text>
+   </g>
+   <g id="patch_4">
+    <path d="M 284.538331 104.413606 
+Q 302.570079 104.413606 319.72976 104.413606 
+" style="fill: none; stroke: #495a67; stroke-width: 0.78; stroke-linecap: round"/>
+    <path d="M 316.52976 102.813606 
+L 319.72976 104.413606 
+L 316.52976 106.013606 
+z
+" style="fill: #495a67; stroke: #495a67; stroke-width: 0.78; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #007e81" x="444.925984" y="75.793989" transform="rotate(-0 444.925984 75.793989)">05</text>
+   </g>
+   <g id="node-4">
+    <text style="font-weight: 700; font-size: 8.7px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #007e81" x="444.925984" y="106.673907" transform="rotate(-0 444.925984 106.673907)">Update</text>
+   </g>
+   <g id="note-4">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #495a67" x="444.925984" y="132.235011" transform="rotate(-0 444.925984 132.235011)">Model state</text>
+   </g>
+   <g id="patch_5">
+    <path d="M 379.442268 104.413606 
+Q 397.474016 104.413606 414.633697 104.413606 
+" style="fill: none; stroke: #495a67; stroke-width: 0.78; stroke-linecap: round"/>
+    <path d="M 411.433697 102.813606 
+L 414.633697 104.413606 
+L 411.433697 106.013606 
+z
+" style="fill: #495a67; stroke: #495a67; stroke-width: 0.78; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 65.310236 176.999025 
+Q 65.310236 162.233553 65.310236 148.41841 
+" style="fill: none; stroke: #007e81; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 63.710236 151.61841 
+L 65.310236 148.41841 
+L 66.910236 151.61841 
+z
+" style="fill: #007e81; stroke: #007e81; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="feedback">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #007e81" x="255.11811" y="165.080617" transform="rotate(-0 255.11811 165.080617)">Only verified observations enter the next round</text>
+   </g>
+  </g>
+  <g id="sample-title">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #182a38" x="11.338583" y="17.905133" transform="rotate(-0 11.338583 17.905133)">A complete observation cycle</text>
+  </g>
+  <g id="sample-warning">
+   <text style="font-weight: 700; font-size: 6.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #925221" x="498.897638" y="16.995563" transform="rotate(-0 498.897638 16.995563)">ILLUSTRATIVE ONLY</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p3e4097807c">
+   <rect x="17.858268" y="48.302362" width="474.519685" height="136.856693"/>
+  </clipPath>
+ </defs>
+</svg>

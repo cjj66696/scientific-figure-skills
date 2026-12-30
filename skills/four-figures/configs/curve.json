@@ -1,0 +1,61 @@
+{
+  "method": "curve",
+  "module": "benchmark",
+  "title": "Performance across a fixed budget",
+  "width_mm": 144,
+  "height_mm": 108,
+  "data": {
+    "x": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25,
+      30
+    ],
+    "x_label": "Completed evaluations",
+    "y_label": "Held-out score",
+    "limits": [
+      0,
+      30,
+      0,
+      1
+    ],
+    "series": [
+      {
+        "name": "Adaptive",
+        "y": [
+          0.21,
+          0.36,
+          0.54,
+          0.63,
+          0.76,
+          0.8,
+          0.86
+        ]
+      },
+      {
+        "name": "Random",
+        "y": [
+          0.21,
+          0.27,
+          0.37,
+          0.45,
+          0.62,
+          0.61,
+          0.67
+        ]
+      }
+    ]
+  },
+  "style": {
+    "colors": [
+      "#135F92",
+      "#B44842",
+      "#0B827E"
+    ],
+    "stroke_pt": 1.18,
+    "label_pt": 8
+  }
+}

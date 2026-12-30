@@ -1,0 +1,6 @@
+id,label,kind,x,G,dock
+Q,Start,min,0,0,split
+Low,TS-1,ts,0.50,21.8,below
+High,TS-2,ts,0.50,53.4,above
+End1,End-1,min,1,-36.2,below
+End2,End-2,min,1,-5.9,above

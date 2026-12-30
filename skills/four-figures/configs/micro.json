@@ -1,0 +1,78 @@
+{
+  "method": "micro",
+  "module": "images",
+  "title": "Registered multichannel fields",
+  "width_mm": 170,
+  "height_mm": 102,
+  "data": {
+    "pixel_size_um": [
+      2,
+      2
+    ],
+    "scale_um": 50,
+    "shape_px": [
+      140,
+      190
+    ],
+    "channels": [
+      {
+        "label": "Channel 1",
+        "color": "#8C8DFF",
+        "range": [
+          0,
+          1
+        ]
+      },
+      {
+        "label": "Channel 2",
+        "color": "#F876AC",
+        "range": [
+          0,
+          1
+        ]
+      },
+      {
+        "label": "Channel 3",
+        "color": "#55DCC3",
+        "range": [
+          0,
+          1
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "label": "Group A",
+        "ellipses": [
+          [
+            89,
+            73,
+            45,
+            31,
+            -22
+          ]
+        ],
+        "seeds": 234
+      },
+      {
+        "label": "Group B",
+        "ellipses": [
+          [
+            108,
+            66,
+            53,
+            32,
+            22
+          ]
+        ],
+        "seeds": 98
+      }
+    ]
+  },
+  "style": {
+    "footnote": "Geometric test fields  /  fixed channel mapping",
+    "letter_pt": 9,
+    "text_pt": 8,
+    "scale_width_pt": 0.9
+  }
+}

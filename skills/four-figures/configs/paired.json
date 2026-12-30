@@ -1,0 +1,64 @@
+{
+  "method": "paired",
+  "module": "fragment",
+  "title": "Matched changes in a signed response",
+  "width_mm": 170,
+  "height_mm": 82,
+  "data": {
+    "unit": "Response (a.u.)",
+    "limits": [
+      -0.4,
+      0.4
+    ],
+    "initial": "Before",
+    "final": "After",
+    "pairs": [
+      {
+        "id": "a",
+        "label": "Site 1",
+        "before": -0.27,
+        "after": 0.05
+      },
+      {
+        "id": "b",
+        "label": "Site 2",
+        "before": 0.13,
+        "after": 0.29
+      },
+      {
+        "id": "c",
+        "label": "Site 3",
+        "before": 0.33,
+        "after": -0.14
+      },
+      {
+        "id": "d",
+        "label": "Site 4",
+        "before": -0.21,
+        "after": -0.29
+      },
+      {
+        "id": "e",
+        "label": "Site 5",
+        "before": 0.03,
+        "after": 0.03
+      },
+      {
+        "id": "f",
+        "label": "Site 6",
+        "before": 0.3,
+        "after": 0.11
+      }
+    ]
+  },
+  "style": {
+    "ink": "#213440",
+    "gray": "#506575",
+    "rule": "#B8C9CF",
+    "pale": "#F0F5F4",
+    "fixed": "#006D77",
+    "variable": "#9E5B3A",
+    "changed": "#A97086",
+    "stroke_pt": 0.85
+  }
+}

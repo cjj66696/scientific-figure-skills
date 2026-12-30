@@ -1,0 +1,47 @@
+{
+  "method": "interval",
+  "module": "benchmark",
+  "title": "One comparison per independent group",
+  "width_mm": 143,
+  "height_mm": 93,
+  "data": {
+    "labels": [
+      "Group A",
+      "Group B",
+      "Group C",
+      "Group D"
+    ],
+    "values": [
+      0.14,
+      -0.04,
+      0.08,
+      0.18
+    ],
+    "lower": [
+      0.06,
+      -0.13,
+      -0.03,
+      0.15
+    ],
+    "upper": [
+      0.19,
+      0.04,
+      0.16,
+      0.25
+    ],
+    "interval_label": "Estimate and 95% CI (a.u.)",
+    "limits": [
+      -0.2,
+      0.3
+    ]
+  },
+  "style": {
+    "colors": [
+      "#074B70",
+      "#AB493C",
+      "#298678"
+    ],
+    "stroke_pt": 1.18,
+    "label_pt": 8
+  }
+}

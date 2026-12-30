@@ -1,0 +1,10 @@
+id,label,kind,x,G,dock
+S,Entry,min,0,8.6,below
+T1,TS-1,ts,0.125,29.8,above
+I1,Int-1,min,0.25,4.3,below
+T2,TS-2,ts,0.375,22.7,above
+I2,Int-2,min,0.50,-6.9,below
+T3,TS-3,ts,0.625,17.4,above
+I3,Int-3,min,0.75,1.8,below
+T4,TS-4,ts,0.875,15.6,above
+Z,Exit,min,1,-13.2,below

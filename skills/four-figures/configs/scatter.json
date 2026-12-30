@@ -1,0 +1,217 @@
+{
+  "method": "scatter",
+  "module": "omics",
+  "title": "Descriptor–response relationship",
+  "width_mm": 156,
+  "height_mm": 91,
+  "data": {
+    "xlim": [
+      0,
+      2.18
+    ],
+    "ylim": [
+      14,
+      79
+    ],
+    "x_label": "Descriptor X (dimensionless)",
+    "y_label": "Response (%)",
+    "points": [
+      {
+        "id": "D-1",
+        "x": 0.12,
+        "y": 24.88,
+        "group": "Development"
+      },
+      {
+        "id": "D-2",
+        "x": 0.202,
+        "y": 29.3033,
+        "group": "Development"
+      },
+      {
+        "id": "D-3",
+        "x": 0.284,
+        "y": 24.3354,
+        "group": "Development"
+      },
+      {
+        "id": "D-4",
+        "x": 0.366,
+        "y": 36.5052,
+        "group": "Development"
+      },
+      {
+        "id": "D-5",
+        "x": 0.448,
+        "y": 26.792,
+        "group": "Development"
+      },
+      {
+        "id": "D-6",
+        "x": 0.53,
+        "y": 39.875,
+        "group": "Development"
+      },
+      {
+        "id": "D-7",
+        "x": 0.612,
+        "y": 33.2408,
+        "group": "Development"
+      },
+      {
+        "id": "D-8",
+        "x": 0.694,
+        "y": 39.7918,
+        "group": "Development"
+      },
+      {
+        "id": "D-9",
+        "x": 0.776,
+        "y": 41.9986,
+        "group": "Development"
+      },
+      {
+        "id": "D-10",
+        "x": 0.858,
+        "y": 38.9478,
+        "group": "Development"
+      },
+      {
+        "id": "D-11",
+        "x": 0.94,
+        "y": 49.8356,
+        "group": "Development"
+      },
+      {
+        "id": "D-12",
+        "x": 1.022,
+        "y": 40.5448,
+        "group": "Development"
+      },
+      {
+        "id": "D-13",
+        "x": 1.104,
+        "y": 54.1389,
+        "group": "Development"
+      },
+      {
+        "id": "D-14",
+        "x": 1.186,
+        "y": 46.1495,
+        "group": "Development"
+      },
+      {
+        "id": "D-15",
+        "x": 1.268,
+        "y": 54.6625,
+        "group": "Development"
+      },
+      {
+        "id": "D-16",
+        "x": 1.35,
+        "y": 54.6442,
+        "group": "Development"
+      },
+      {
+        "id": "D-17",
+        "x": 1.432,
+        "y": 53.692,
+        "group": "Development"
+      },
+      {
+        "id": "D-18",
+        "x": 1.514,
+        "y": 62.9753,
+        "group": "Development"
+      },
+      {
+        "id": "D-19",
+        "x": 1.596,
+        "y": 54.5139,
+        "group": "Development"
+      },
+      {
+        "id": "D-20",
+        "x": 1.678,
+        "y": 68.1989,
+        "group": "Development"
+      },
+      {
+        "id": "D-21",
+        "x": 1.76,
+        "y": 59.2142,
+        "group": "Development"
+      },
+      {
+        "id": "D-22",
+        "x": 1.842,
+        "y": 69.4525,
+        "group": "Development"
+      },
+      {
+        "id": "V-1",
+        "x": 0.25,
+        "y": 31,
+        "group": "Independent check"
+      },
+      {
+        "id": "V-2",
+        "x": 0.63,
+        "y": 32,
+        "group": "Independent check"
+      },
+      {
+        "id": "V-3",
+        "x": 1.04,
+        "y": 48,
+        "group": "Independent check"
+      },
+      {
+        "id": "V-4",
+        "x": 1.32,
+        "y": 48,
+        "group": "Independent check"
+      },
+      {
+        "id": "V-5",
+        "x": 1.69,
+        "y": 67,
+        "group": "Independent check",
+        "label": "V–5",
+        "offset": [
+          8,
+          8
+        ]
+      },
+      {
+        "id": "V-6",
+        "x": 1.92,
+        "y": 63,
+        "group": "Independent check"
+      }
+    ],
+    "model": {
+      "slope": 24,
+      "intercept": 22,
+      "group": "Development",
+      "label": "Supplied model"
+    },
+    "note": "One point per case. Dashed model spans development inputs only."
+  },
+  "style": {
+    "body_pt": 8,
+    "tick_pt": 7,
+    "marker_pt": 5.7,
+    "axis_pt": 0.65,
+    "groups": {
+      "Development": {
+        "color": "#8495A2",
+        "marker": "o"
+      },
+      "Independent check": {
+        "color": "#8B3559",
+        "marker": "D"
+      }
+    }
+  }
+}

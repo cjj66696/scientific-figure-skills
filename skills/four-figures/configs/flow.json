@@ -1,0 +1,33 @@
+{
+  "method": "flow",
+  "module": "benchmark",
+  "title": "A complete observation cycle",
+  "width_mm": 180,
+  "height_mm": 71,
+  "data": {
+    "nodes": [
+      "Select",
+      "Assign",
+      "Observe",
+      "Verify",
+      "Update"
+    ],
+    "notes": [
+      "Eligible pool",
+      "Task log",
+      "Readout",
+      "Quality gate",
+      "Model state"
+    ],
+    "feedback": "Only verified observations enter the next round"
+  },
+  "style": {
+    "colors": [
+      "#114670",
+      "#007E81",
+      "#74498C"
+    ],
+    "stroke_pt": 1.18,
+    "label_pt": 8
+  }
+}

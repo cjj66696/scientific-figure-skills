@@ -1,0 +1,74 @@
+{
+  "method": "parity",
+  "module": "benchmark",
+  "title": "Independent prediction check",
+  "width_mm": 125,
+  "height_mm": 113,
+  "data": {
+    "x_label": "Observed (a.u.)",
+    "y_label": "Predicted (a.u.)",
+    "limits": [
+      0,
+      10,
+      0,
+      10
+    ],
+    "series": [
+      {
+        "name": "Calibration",
+        "x": [
+          1,
+          2.1,
+          3,
+          3.5,
+          5,
+          5.6,
+          6.4,
+          7.6,
+          8.2,
+          9
+        ],
+        "y": [
+          1.2,
+          1.7,
+          3.5,
+          3.3,
+          4.2,
+          6.1,
+          6.3,
+          7.4,
+          7.6,
+          9.2
+        ]
+      },
+      {
+        "name": "External",
+        "x": [
+          1.5,
+          3,
+          4.7,
+          5.3,
+          7,
+          8.7
+        ],
+        "y": [
+          2.5,
+          2.6,
+          4.7,
+          4.8,
+          7.6,
+          7.9
+        ]
+      }
+    ]
+  },
+  "style": {
+    "colors": [
+      "#8A96A7",
+      "#2B377B",
+      "#DD6214"
+    ],
+    "stroke_pt": 1.18,
+    "label_pt": 8
+  }
+}

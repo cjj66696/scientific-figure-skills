@@ -1,0 +1,74 @@
+{
+  "method": "volume",
+  "module": "images",
+  "title": "Orthogonal slices and projection",
+  "width_mm": 167,
+  "height_mm": 86,
+  "data": {
+    "spacing_um": [
+      3.6,
+      2.2,
+      2.2
+    ],
+    "shape_zyx": [
+      58,
+      120,
+      128
+    ],
+    "z_index": 30,
+    "y_index": 63,
+    "scale_um": 50,
+    "objects": [
+      {
+        "center_zyx": [
+          32,
+          57,
+          59
+        ],
+        "radii_zyx": [
+          21,
+          42,
+          47
+        ],
+        "weight": 0.7
+      },
+      {
+        "center_zyx": [
+          20,
+          70,
+          87
+        ],
+        "radii_zyx": [
+          12,
+          18,
+          26
+        ],
+        "weight": 0.82
+      },
+      {
+        "center_zyx": [
+          42,
+          47,
+          26
+        ],
+        "radii_zyx": [
+          9,
+          12,
+          16
+        ],
+        "weight": 1
+      }
+    ],
+    "display_range": [
+      0,
+      1.25
+    ]
+  },
+  "style": {
+    "cmap": "magma",
+    "guide": "#77D8D8",
+    "letter_pt": 9,
+    "text_pt": 8,
+    "scale_width_pt": 0.85
+  }
+}

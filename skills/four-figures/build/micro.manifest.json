@@ -1,0 +1,101 @@
+{
+  "inputs": {
+    "config": "5cb8d9410793efa542dc5fb48b5ba17e6c9043bca8190787f5ad11a0bb400c0d",
+    "assets": {},
+    "engine": "3d0e5f52d047d53825b161d7a05bb368afabe326522e1743198b1c607e478e18",
+    "module": "7c3646ed3133955a6c8481de261e62c5fc8da6285852bd7dfdcf6d4399e1efbb"
+  },
+  "files": {
+    "micro.svg": "dda8de1c61022ebd683c5192b21ce28826a5baa36eb5acd95abec0c613710565",
+    "micro.pdf": "70020664e4094d49a4812192cdc91749f1903b8e216c6dc76fe9112ca4526a0f",
+    "micro.png": "d4876c1739edd70b70c833cceb7897eaed705893137198cadabd3b824f3c7056"
+  },
+  "method": "micro",
+  "text_pt": [
+    [
+      "50 μm",
+      435.14,
+      145.515,
+      457.64,
+      152.515
+    ],
+    [
+      "50 μm",
+      435.14,
+      46.198,
+      457.64,
+      53.198
+    ],
+    [
+      "Registered multichannel fields",
+      11.339,
+      268.827,
+      185.339,
+      278.827
+    ],
+    [
+      "ILLUSTRATIVE ONLY",
+      398.809,
+      270.577,
+      470.551,
+      277.077
+    ],
+    [
+      "Group A",
+      15.861,
+      165.794,
+      48.189,
+      173.794
+    ],
+    [
+      "Channel 1",
+      77.863,
+      227.307,
+      122.363,
+      235.307
+    ],
+    [
+      "Channel 2",
+      181.71,
+      227.307,
+      226.21,
+      235.307
+    ],
+    [
+      "Channel 3",
+      285.557,
+      227.307,
+      330.057,
+      235.307
+    ],
+    [
+      "Merge",
+      397.404,
+      227.307,
+      425.904,
+      235.307
+    ],
+    [
+      "Group B",
+      15.861,
+      66.476,
+      48.189,
+      74.476
+    ],
+    [
+      "Geometric test fields  /  fixed channel mapping",
+      53.972,
+      6.409,
+      240.229,
+      14.409
+    ]
+  ],
+  "software": {
+    "python": "3.14.5",
+    "matplotlib": "3.11.2",
+    "numpy": "2.5.5",
+    "pillow": "13.0.0",
+    "pymupdf": "2.3"
+  },
+  "dpi": 450
+}

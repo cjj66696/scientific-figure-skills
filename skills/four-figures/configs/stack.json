@@ -1,0 +1,77 @@
+{
+  "method": "stack",
+  "module": "fragment",
+  "title": "Single layer and two stacking arrangements",
+  "width_mm": 170,
+  "height_mm": 68,
+  "data": {
+    "note": "Shared orthographic view",
+    "azimuth": 34,
+    "tilt": 34,
+    "states": [
+      {
+        "id": "one",
+        "label": "Single layer",
+        "layers": [
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "id": "reg",
+        "label": "Registered stack",
+        "layers": [
+          [
+            0,
+            0,
+            -1.1
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1.1
+          ]
+        ]
+      },
+      {
+        "id": "off",
+        "label": "Slipped stack",
+        "layers": [
+          [
+            -0.9,
+            0.27,
+            -1.1
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0.9,
+            -0.27,
+            1.1
+          ]
+        ]
+      }
+    ]
+  },
+  "style": {
+    "ink": "#213440",
+    "gray": "#506575",
+    "rule": "#B8C9CF",
+    "pale": "#F0F5F4",
+    "fixed": "#376B84",
+    "variable": "#A66B54",
+    "changed": "#A97086",
+    "stroke_pt": 0.85
+  }
+}

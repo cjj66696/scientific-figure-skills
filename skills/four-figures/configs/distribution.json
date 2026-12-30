@@ -1,0 +1,165 @@
+{
+  "method": "distribution",
+  "module": "images",
+  "title": "Observations nested within units",
+  "width_mm": 159,
+  "height_mm": 101,
+  "data": {
+    "groups": [
+      {
+        "label": "Group A",
+        "color": "#555987",
+        "units": [
+          {
+            "id": "U1",
+            "values": [
+              8,
+              11,
+              13,
+              14,
+              10
+            ]
+          },
+          {
+            "id": "U2",
+            "values": [
+              11,
+              10,
+              13,
+              15,
+              16
+            ]
+          },
+          {
+            "id": "U3",
+            "values": [
+              14,
+              13,
+              12,
+              11
+            ]
+          },
+          {
+            "id": "U4",
+            "values": [
+              10,
+              12,
+              16,
+              17,
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Group B",
+        "color": "#287E79",
+        "units": [
+          {
+            "id": "U1",
+            "values": [
+              13,
+              16,
+              17,
+              11,
+              15
+            ]
+          },
+          {
+            "id": "U2",
+            "values": [
+              16,
+              14,
+              14,
+              18,
+              17
+            ]
+          },
+          {
+            "id": "U3",
+            "values": [
+              15,
+              17,
+              22,
+              18
+            ]
+          },
+          {
+            "id": "U4",
+            "values": [
+              18,
+              14,
+              16,
+              21,
+              20
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Group C",
+        "color": "#A65169",
+        "units": [
+          {
+            "id": "U1",
+            "values": [
+              15,
+              18,
+              16,
+              21,
+              20
+            ]
+          },
+          {
+            "id": "U2",
+            "values": [
+              17,
+              20,
+              24,
+              18,
+              21
+            ]
+          },
+          {
+            "id": "U3",
+            "values": [
+              17,
+              22,
+              24,
+              19
+            ]
+          },
+          {
+            "id": "U4",
+            "values": [
+              20,
+              20,
+              25,
+              19,
+              24
+            ]
+          }
+        ]
+      }
+    ],
+    "metric": "Feature value",
+    "unit": "a.u.",
+    "y_limits": [
+      5,
+      28
+    ],
+    "y_ticks": [
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  "style": {
+    "guide": "#DBE1E1",
+    "text_pt": 8,
+    "raw_size_pt2": 11,
+    "median_size_pt2": 26
+  }
+}

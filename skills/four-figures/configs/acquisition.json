@@ -1,0 +1,86 @@
+{
+  "method": "acquisition",
+  "module": "benchmark",
+  "title": "From prediction to selection",
+  "width_mm": 156,
+  "height_mm": 113,
+  "data": {
+    "x": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "mean": [
+      0.32,
+      0.41,
+      0.61,
+      0.53,
+      0.48,
+      0.64,
+      0.77,
+      0.58,
+      0.43,
+      0.61,
+      0.62
+    ],
+    "sd": [
+      0.08,
+      0.14,
+      0.18,
+      0.09,
+      0.15,
+      0.16,
+      0.05,
+      0.12,
+      0.15,
+      0.09,
+      0.15
+    ],
+    "utility": [
+      0.02,
+      0.09,
+      0.24,
+      0.07,
+      0.14,
+      0.31,
+      0.12,
+      0.02,
+      0.08,
+      0.15,
+      0.2
+    ],
+    "observed": [
+      0,
+      3,
+      6,
+      9
+    ],
+    "observed_y": [
+      0.35,
+      0.51,
+      0.82,
+      0.57
+    ],
+    "x_label": "Candidate coordinate",
+    "y_label": "Prediction",
+    "score_label": "Utility",
+    "band": "Mean ± 1 SD"
+  },
+  "style": {
+    "colors": [
+      "#29598C",
+      "#B94B18",
+      "#CDDFEF"
+    ],
+    "stroke_pt": 1.18,
+    "label_pt": 8
+  }
+}

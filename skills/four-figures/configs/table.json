@@ -1,0 +1,74 @@
+{
+  "method": "table",
+  "module": "benchmark",
+  "title": "Record alignment and missing values",
+  "width_mm": 152,
+  "height_mm": 102,
+  "data": {
+    "columns": [
+      "ID",
+      "Panel A",
+      "Panel B",
+      "Source"
+    ],
+    "rows": [
+      [
+        "R1",
+        "100",
+        "42",
+        "Set 1"
+      ],
+      [
+        "R2",
+        "94",
+        "48",
+        "Set 1"
+      ],
+      [
+        "R3",
+        "88",
+        "54",
+        "Set 1"
+      ],
+      [
+        "R4",
+        "82",
+        "60",
+        "Set 1"
+      ],
+      [
+        "R5",
+        "76",
+        "66",
+        "Set 2"
+      ],
+      [
+        "R6",
+        "70",
+        "72",
+        "Set 2"
+      ],
+      [
+        "R7",
+        "64",
+        "78",
+        "Set 2"
+      ],
+      [
+        "R8",
+        "58",
+        null,
+        "Set 2"
+      ]
+    ]
+  },
+  "style": {
+    "colors": [
+      "#135F92",
+      "#B44842",
+      "#0B827E"
+    ],
+    "stroke_pt": 1.18,
+    "label_pt": 8
+  }
+}

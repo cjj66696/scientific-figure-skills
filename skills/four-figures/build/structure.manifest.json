@@ -1,0 +1,115 @@
+{
+  "inputs": {
+    "config": "991d5c5a60af07cbd71fa9025a0f5476870e6f793a720de0a176093f715cde9a",
+    "assets": {},
+    "engine": "3d0e5f52d047d53825b161d7a05bb368afabe326522e1743198b1c607e478e18",
+    "module": "a8c7ef976c67729b0771b63f7fc70378105c015432d67380c07dabbcf4d679d2"
+  },
+  "files": {
+    "structure.svg": "428dbfe56e73a44f28e3e3daf701054414c7ad7f9ca66df527279aea3e93d330",
+    "structure.pdf": "01ed9edb92b388dd9be5abca4f96ddfc3284eaf49f2dd5cd08d4fc39b1a1a7a5",
+    "structure.png": "8a8847753f9f4410514becbfa3e4897987ad2d797adba8f13b1166774276db6a"
+  },
+  "method": "structure",
+  "text_pt": [
+    [
+      "A   Junction at edge",
+      35.939,
+      149.385,
+      118.939,
+      156.785
+    ],
+    [
+      "Retained fragments share IDs",
+      35.939,
+      41.76,
+      132.494,
+      48.869
+    ],
+    [
+      "Site 1",
+      122.489,
+      119.074,
+      142.489,
+      126.256
+    ],
+    [
+      "Site 2",
+      129.66,
+      70.003,
+      149.66,
+      77.184
+    ],
+    [
+      "B   Junction offset",
+      250.38,
+      149.385,
+      324.88,
+      156.785
+    ],
+    [
+      "Attachment index changes",
+      250.38,
+      41.76,
+      337.146,
+      48.869
+    ],
+    [
+      "Site 1",
+      336.93,
+      119.074,
+      356.93,
+      126.256
+    ],
+    [
+      "Site 2",
+      375.804,
+      64.086,
+      395.804,
+      71.268
+    ],
+    [
+      "Retained",
+      45.375,
+      21.21,
+      77.062,
+      28.392
+    ],
+    [
+      "Linker",
+      148.306,
+      21.21,
+      170.056,
+      28.392
+    ],
+    [
+      "Edited site",
+      251.238,
+      21.21,
+      288.238,
+      28.392
+    ],
+    [
+      "Fragment attachment alternatives",
+      11.339,
+      175.283,
+      209.198,
+      185.283
+    ],
+    [
+      "ILLUSTRATIVE ONLY",
+      398.809,
+      177.033,
+      470.551,
+      183.533
+    ]
+  ],
+  "software": {
+    "python": "3.14.5",
+    "matplotlib": "3.11.2",
+    "numpy": "2.5.5",
+    "pillow": "13.0.0",
+    "pymupdf": "2.3"
+  },
+  "dpi": 450
+}

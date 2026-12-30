@@ -1,0 +1,76 @@
+{
+  "schema": "figure-taste-v1",
+  "target": {
+    "task": "journal",
+    "kind": "line"
+  },
+  "defaults": {
+    "width_mm": 155,
+    "grid": "major",
+    "labels": "legend"
+  },
+  "required": {
+    "font_pt": 8
+  },
+  "events": [
+    {
+      "id": "v1",
+      "revision": 1,
+      "task": "journal",
+      "kind": "line",
+      "type": "vote",
+      "sign": 1
+    },
+    {
+      "id": "r1",
+      "revision": 2,
+      "task": "journal",
+      "kind": "line",
+      "type": "region",
+      "sign": -1,
+      "points": [
+        [
+          0.13,
+          0.37
+        ]
+      ]
+    },
+    {
+      "id": "a1",
+      "revision": 3,
+      "task": "journal",
+      "kind": "*",
+      "type": "choice",
+      "field": "grid",
+      "options": {
+        "A": {
+          "grid": "none",
+          "stroke_pt": 1.1
+        },
+        "B": {
+          "grid": "light",
+          "stroke_pt": 1.1
+        }
+      },
+      "selected": "B"
+    },
+    {
+      "id": "d1",
+      "revision": 4,
+      "task": "journal",
+      "kind": "line",
+      "type": "direct",
+      "field": "stroke_pt",
+      "value": 1.2
+    },
+    {
+      "id": "d2",
+      "revision": 5,
+      "task": "talk",
+      "kind": "line",
+      "type": "direct",
+      "field": "stroke_pt",
+      "value": 2.4
+    }
+  ]
+}

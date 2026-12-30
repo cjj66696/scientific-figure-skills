@@ -1,0 +1,352 @@
+{
+  "method": "embedding",
+  "module": "omics",
+  "title": "Sample scores across two data types",
+  "width_mm": 176,
+  "height_mm": 92,
+  "data": {
+    "panels": [
+      {
+        "name": "Measurement set 1",
+        "xlim": [
+          -4.6,
+          4.6
+        ],
+        "ylim": [
+          -3.1,
+          3.1
+        ],
+        "explained": [
+          43.8,
+          18.5
+        ],
+        "points": [
+          {
+            "id": "S-1",
+            "x": -1.85,
+            "y": 1.65,
+            "group": "Reference"
+          },
+          {
+            "id": "S-2",
+            "x": -0.7817,
+            "y": 0.5189,
+            "group": "Reference"
+          },
+          {
+            "id": "S-3",
+            "x": -3.5953,
+            "y": -0.9617,
+            "group": "Reference"
+          },
+          {
+            "id": "S-4",
+            "x": -0.7976,
+            "y": 0.3883,
+            "group": "Reference"
+          },
+          {
+            "id": "S-5",
+            "x": -2.492,
+            "y": 2.0306,
+            "group": "Reference"
+          },
+          {
+            "id": "S-6",
+            "x": -3.1626,
+            "y": 0.6391,
+            "group": "Reference"
+          },
+          {
+            "id": "S-7",
+            "x": -0.7349,
+            "y": -1.3327,
+            "group": "Reference"
+          },
+          {
+            "id": "S-8",
+            "x": -3.7114,
+            "y": -0.0687,
+            "group": "Reference"
+          },
+          {
+            "id": "S-9",
+            "x": -1.6083,
+            "y": 2.4477,
+            "group": "Reference"
+          },
+          {
+            "id": "S-10",
+            "x": -1.4247,
+            "y": 2.0731,
+            "group": "Reference"
+          },
+          {
+            "id": "S-11",
+            "x": -3.4101,
+            "y": 0.1124,
+            "group": "Reference"
+          },
+          {
+            "id": "S-12",
+            "x": -0.3079,
+            "y": 0.6079,
+            "group": "Reference"
+          },
+          {
+            "id": "S-13",
+            "x": 2.31,
+            "y": 0.67,
+            "group": "Comparison"
+          },
+          {
+            "id": "S-14",
+            "x": 3.3783,
+            "y": -0.4611,
+            "group": "Comparison"
+          },
+          {
+            "id": "S-15",
+            "x": 0.5647,
+            "y": -1.9417,
+            "group": "Comparison"
+          },
+          {
+            "id": "S-16",
+            "x": 3.3624,
+            "y": -0.5917,
+            "group": "Comparison"
+          },
+          {
+            "id": "S-17",
+            "x": 1.668,
+            "y": 1.0506,
+            "group": "Comparison"
+          },
+          {
+            "id": "S-18",
+            "x": 0.9974,
+            "y": -0.3409,
+            "group": "Comparison"
+          },
+          {
+            "id": "S-19",
+            "x": 3.4251,
+            "y": -2.3127,
+            "group": "Comparison"
+          },
+          {
+            "id": "S-20",
+            "x": 0.4486,
+            "y": -1.0487,
+            "group": "Comparison"
+          },
+          {
+            "id": "S-21",
+            "x": 2.5517,
+            "y": 1.4677,
+            "group": "Comparison"
+          },
+          {
+            "id": "S-22",
+            "x": 2.7353,
+            "y": 1.0931,
+            "group": "Comparison"
+          },
+          {
+            "id": "S-23",
+            "x": 0.7499,
+            "y": -0.8676,
+            "group": "Comparison"
+          },
+          {
+            "id": "S-24",
+            "x": 3.8521,
+            "y": -0.3721,
+            "group": "Comparison"
+          }
+        ]
+      },
+      {
+        "name": "Measurement set 2",
+        "xlim": [
+          -4.6,
+          4.6
+        ],
+        "ylim": [
+          -3.1,
+          3.1
+        ],
+        "explained": [
+          35.1,
+          21.8
+        ],
+        "points": [
+          {
+            "id": "S-1",
+            "x": -1.49,
+            "y": 1.31,
+            "group": "Reference"
+          },
+          {
+            "id": "S-2",
+            "x": -0.4217,
+            "y": 0.5016,
+            "group": "Reference"
+          },
+          {
+            "id": "S-3",
+            "x": -3.2353,
+            "y": -0.6235,
+            "group": "Reference"
+          },
+          {
+            "id": "S-4",
+            "x": -0.4376,
+            "y": 0.4399,
+            "group": "Reference"
+          },
+          {
+            "id": "S-5",
+            "x": -2.132,
+            "y": 1.6976,
+            "group": "Reference"
+          },
+          {
+            "id": "S-6",
+            "x": -2.8026,
+            "y": 0.5536,
+            "group": "Reference"
+          },
+          {
+            "id": "S-7",
+            "x": -0.3749,
+            "y": -1.0084,
+            "group": "Reference"
+          },
+          {
+            "id": "S-8",
+            "x": -3.3514,
+            "y": 0.0497,
+            "group": "Reference"
+          },
+          {
+            "id": "S-9",
+            "x": -1.2483,
+            "y": 2.1354,
+            "group": "Reference"
+          },
+          {
+            "id": "S-10",
+            "x": -1.0647,
+            "y": 1.923,
+            "group": "Reference"
+          },
+          {
+            "id": "S-11",
+            "x": -3.0501,
+            "y": 0.4095,
+            "group": "Reference"
+          },
+          {
+            "id": "S-12",
+            "x": 0.0521,
+            "y": 0.7882,
+            "group": "Reference"
+          },
+          {
+            "id": "S-13",
+            "x": 1.95,
+            "y": 0.33,
+            "group": "Comparison"
+          },
+          {
+            "id": "S-14",
+            "x": 3.0183,
+            "y": -0.4784,
+            "group": "Comparison"
+          },
+          {
+            "id": "S-15",
+            "x": 0.2047,
+            "y": -1.6035,
+            "group": "Comparison"
+          },
+          {
+            "id": "S-16",
+            "x": 3.0024,
+            "y": -0.5401,
+            "group": "Comparison"
+          },
+          {
+            "id": "S-17",
+            "x": 1.308,
+            "y": 0.7176,
+            "group": "Comparison"
+          },
+          {
+            "id": "S-18",
+            "x": 0.6374,
+            "y": -0.4264,
+            "group": "Comparison"
+          },
+          {
+            "id": "S-19",
+            "x": 3.0651,
+            "y": -1.9884,
+            "group": "Comparison"
+          },
+          {
+            "id": "S-20",
+            "x": 0.0886,
+            "y": -0.9303,
+            "group": "Comparison"
+          },
+          {
+            "id": "S-21",
+            "x": 2.1917,
+            "y": 1.1554,
+            "group": "Comparison"
+          },
+          {
+            "id": "S-22",
+            "x": 2.3753,
+            "y": 0.943,
+            "group": "Comparison"
+          },
+          {
+            "id": "S-23",
+            "x": 0.3899,
+            "y": -0.5705,
+            "group": "Comparison"
+          },
+          {
+            "id": "S-24",
+            "x": 3.4921,
+            "y": -0.1918,
+            "group": "Comparison"
+          }
+        ]
+      }
+    ],
+    "note": "Sample IDs link data types. Scores and explained variance are specific to each panel."
+  },
+  "style": {
+    "body_pt": 8,
+    "tick_pt": 7,
+    "marker_pt": 5.7,
+    "axis_pt": 0.65,
+    "groups": {
+      "Reference": {
+        "color": "#426D98",
+        "marker": "o",
+        "line": "-"
+      },
+      "Comparison": {
+        "color": "#AC4D65",
+        "marker": "s",
+        "line": "--"
+      }
+    }
+  }
+}
